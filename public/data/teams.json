@@ -238,7 +238,7 @@
       "רועי שביט"
     ],
     "display_name": "ילדים ב שקד",
-    "sample_note": null,
+    "sample_note": "איתן בן עטיה מחליף",
     "sport": "basketball",
     "team_id": "T_030",
     "tier": null
@@ -340,7 +340,7 @@
       "ירון רוטנברג"
     ],
     "display_name": "נערים ארצית",
-    "sample_note": "במקום רביעי כי אין אולם",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_040",
     "tier": "ארצית"
@@ -473,7 +473,7 @@
   {
     "category": "mini_b",
     "coaches": [
-      "ברק וינריב"
+      "עודד הנדלר"
     ],
     "display_name": "קט סל ב גן נר",
     "sample_note": null,
@@ -528,7 +528,8 @@
   {
     "category": "mini_a",
     "coaches": [
-      "ברק וינריב"
+      "ברק וינריב",
+      "עודד הנדלר"
     ],
     "display_name": "קט סל א גן נר",
     "sample_note": null,
@@ -578,17 +579,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_068",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "בן רצין"
-    ],
-    "display_name": "חוגי בית השיטה א-ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_069",
     "tier": null
   },
   {
@@ -686,7 +676,7 @@
       "עופר כספי"
     ],
     "display_name": "חוגי בנות בית השיטה",
-    "sample_note": null,
+    "sample_note": "חוג השלמה",
     "sport": "basketball",
     "team_id": "T_082",
     "tier": null
@@ -962,7 +952,8 @@
   {
     "category": "pre_mini",
     "coaches": [
-      "רועי שביט"
+      "רועי שביט",
+      "רועי שביט )"
     ],
     "display_name": "טרום עין הנציב/ביכורה",
     "sample_note": "ג-ד בנים",
@@ -977,7 +968,7 @@
       "עדי פירסטנברג"
     ],
     "display_name": "ילדות א בוגרות/ילדות א צעירות",
-    "sample_note": null,
+    "sample_note": "שעה וחצי",
     "sport": "basketball",
     "team_id": "T_117",
     "tier": null

@@ -1,21 +1,6 @@
 {
-  "generated_at": "2026-11-28T13:58:19Z",
+  "generated_at": "2026-11-28T22:42:24Z",
   "sessions": [
-    {
-      "activity_type": "blocked_hall",
-      "coach_text": null,
-      "date": "2026-11-21",
-      "end": "2026-11-21T21:45:00+02:00",
-      "flags": null,
-      "id": "64mi5eo8jou64dfsajf3rkiokm",
-      "location": "ניר דוד",
-      "notes": null,
-      "sport": "n/a",
-      "start": "2026-11-21T09:45:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-15",
-      "weekday": 6
-    },
     {
       "activity_type": "training",
       "coach_text": "גיא גודס/גולן יבלונבסקי",
@@ -34,21 +19,6 @@
       "weekday": 0
     },
     {
-      "activity_type": "training",
-      "coach_text": "איתן פרג",
-      "date": "2026-11-22",
-      "end": "2026-11-22T15:40:00+02:00",
-      "flags": null,
-      "id": "0607dvpebucve5jjtvss042eq6",
-      "location": "חמדיה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-22T14:40:00+02:00",
-      "team_id": "T_068",
-      "week_key": "2026-11-22",
-      "weekday": 0
-    },
-    {
       "activity_type": "blocked_hall",
       "coach_text": null,
       "date": "2026-11-22",
@@ -59,21 +29,6 @@
       "notes": null,
       "sport": "n/a",
       "start": "2026-11-22T16:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 0
-    },
-    {
-      "activity_type": "other_sport",
-      "coach_text": null,
-      "date": "2026-11-22",
-      "end": "2026-11-22T18:00:00+02:00",
-      "flags": null,
-      "id": "5dt2gmmhhldtloc2qjig6c60b4",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "volleyball",
-      "start": "2026-11-22T16:30:00+02:00",
       "team_id": null,
       "week_key": "2026-11-22",
       "weekday": 0
@@ -154,57 +109,6 @@
       "weekday": 0
     },
     {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-22",
-      "end": "2026-11-22T20:30:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "36t9cburgonm1uhh6eiv83nqaq",
-      "location": "חמדיה",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-22T18:30:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 0
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-22",
-      "end": "2026-11-22T22:30:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "10e45l87qhmmenhaep4baunrbs",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-22T21:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 0
-    },
-    {
-      "activity_type": "other_sport",
-      "coach_text": null,
-      "date": "2026-11-23",
-      "end": "2026-11-23T16:30:00+02:00",
-      "flags": null,
-      "id": "1um7t0ijimfij5r5uet513sogo",
-      "location": "עין חרוד",
-      "notes": [
-        "חצי אולם"
-      ],
-      "sport": "volleyball",
-      "start": "2026-11-23T15:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 1
-    },
-    {
       "activity_type": "blocked_hall",
       "coach_text": null,
       "date": "2026-11-23",
@@ -216,21 +120,6 @@
       "sport": "n/a",
       "start": "2026-11-23T15:30:00+02:00",
       "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 1
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-11-23",
-      "end": "2026-11-23T17:30:00+02:00",
-      "flags": null,
-      "id": "388jd52577siqrjvk3q734p48b",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-23T16:00:00+02:00",
-      "team_id": "T_057",
       "week_key": "2026-11-22",
       "weekday": 1
     },
@@ -265,36 +154,6 @@
       "weekday": 1
     },
     {
-      "activity_type": "other_sport",
-      "coach_text": null,
-      "date": "2026-11-23",
-      "end": "2026-11-23T21:00:00+02:00",
-      "flags": null,
-      "id": "6lsg1ch19cda546uocc8qi265s",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "volleyball",
-      "start": "2026-11-23T18:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 1
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "רועי שביט",
-      "date": "2026-11-23",
-      "end": "2026-11-23T20:00:00+02:00",
-      "flags": null,
-      "id": "456r2ucn3bmg95a57ha7u87kgv",
-      "location": "מעלה גלבוע",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-23T18:30:00+02:00",
-      "team_id": "T_126",
-      "week_key": "2026-11-22",
-      "weekday": 1
-    },
-    {
       "activity_type": "training",
       "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
       "date": "2026-11-23",
@@ -306,38 +165,6 @@
       "sport": "basketball",
       "start": "2026-11-23T19:30:00+02:00",
       "team_id": "T_031",
-      "week_key": "2026-11-22",
-      "weekday": 1
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-23",
-      "end": "2026-11-23T22:00:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "3a102f57o7p7ce40e4tsdjd54d",
-      "location": "בית אלפא",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-23T20:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 1
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "גיזרמו שוכמן",
-      "date": "2026-11-23",
-      "end": "2026-11-23T22:00:00+02:00",
-      "flags": null,
-      "id": "37rh8h5eg492du9d07bv3t5hg0",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-23T20:30:00+02:00",
-      "team_id": "T_037",
       "week_key": "2026-11-22",
       "weekday": 1
     },
@@ -435,36 +262,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "רועי שביט",
-      "date": "2026-11-24",
-      "end": "2026-11-24T19:30:00+02:00",
-      "flags": null,
-      "id": "3480ih4se9njat368q3aoje1n6",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T18:00:00+02:00",
-      "team_id": "T_030",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-11-24",
-      "end": "2026-11-24T19:30:00+02:00",
-      "flags": null,
-      "id": "11k96tjad8jkhtlhdj2nu54oka",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T18:00:00+02:00",
-      "team_id": "T_062",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
       "coach_text": "יהלי שגב",
       "date": "2026-11-24",
       "end": "2026-11-24T21:15:00+02:00",
@@ -496,36 +293,6 @@
       "weekday": 2
     },
     {
-      "activity_type": "training",
-      "coach_text": "איתן בן עטיה",
-      "date": "2026-11-24",
-      "end": "2026-11-24T22:00:00+02:00",
-      "flags": null,
-      "id": "7abaqecoq0ffipggpkgvr7e012",
-      "location": "מסילות",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T20:30:00+02:00",
-      "team_id": "T_127",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-11-25",
-      "end": "2026-11-25T16:30:00+02:00",
-      "flags": null,
-      "id": "08kakslh0khgf2jpjkp4kjcc3j",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T15:00:00+02:00",
-      "team_id": "T_057",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
       "activity_type": "other_sport",
       "coach_text": null,
       "date": "2026-11-25",
@@ -538,21 +305,6 @@
       ],
       "sport": "gymnastics",
       "start": "2026-11-25T16:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "other_sport",
-      "coach_text": null,
-      "date": "2026-11-25",
-      "end": "2026-11-25T21:00:00+02:00",
-      "flags": null,
-      "id": "593ibij9bfhtr2rv9l38du1h9m",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "volleyball",
-      "start": "2026-11-25T17:30:00+02:00",
       "team_id": null,
       "week_key": "2026-11-22",
       "weekday": 3
@@ -576,36 +328,6 @@
       "activity_type": "training",
       "coach_text": "רועי שביט",
       "date": "2026-11-25",
-      "end": "2026-11-25T19:00:00+02:00",
-      "flags": null,
-      "id": "28j8rbomd98ekktjjen0108sla",
-      "location": "מעלה גלבוע",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T17:30:00+02:00",
-      "team_id": "T_126",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "עדי גלמן",
-      "date": "2026-11-25",
-      "end": "2026-11-25T20:30:00+02:00",
-      "flags": null,
-      "id": "0idfa8jpmvc7rfnu1qm70vgbic",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T18:30:00+02:00",
-      "team_id": "T_032",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "רועי שביט",
-      "date": "2026-11-25",
       "end": "2026-11-25T21:00:00+02:00",
       "flags": null,
       "id": "5e93qb4f1em4303f31hhpm0f9p",
@@ -614,23 +336,6 @@
       "sport": "basketball",
       "start": "2026-11-25T19:30:00+02:00",
       "team_id": "T_030",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-25",
-      "end": "2026-11-25T22:30:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "79349fvfpoo7lb9g9vt4da70ub",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-25T20:30:00+02:00",
-      "team_id": null,
       "week_key": "2026-11-22",
       "weekday": 3
     },
@@ -710,21 +415,6 @@
       "weekday": 4
     },
     {
-      "activity_type": "other_sport",
-      "coach_text": null,
-      "date": "2026-11-26",
-      "end": "2026-11-26T21:00:00+02:00",
-      "flags": null,
-      "id": "chj34o9kcop3ab9gcgrj2b9k68p30bb26osmcb9gc4qjcopk6thm6opp6o",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "volleyball",
-      "start": "2026-11-26T18:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 4
-    },
-    {
       "activity_type": "training",
       "coach_text": "טל יזרעאלי",
       "date": "2026-11-26",
@@ -740,38 +430,6 @@
       "weekday": 4
     },
     {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-11-26",
-      "end": "2026-11-26T21:00:00+02:00",
-      "flags": null,
-      "id": "0dl1fugrnv30l50ucjgnjqv5jo",
-      "location": "מגרש חדש גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-26T19:30:00+02:00",
-      "team_id": "T_062",
-      "week_key": "2026-11-22",
-      "weekday": 4
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-26",
-      "end": "2026-11-26T22:30:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "68ho64h34s6sb3pu3s67c7goqr",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-26T21:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 4
-    },
-    {
       "activity_type": "blocked_hall",
       "coach_text": null,
       "date": "2026-11-27",
@@ -782,23 +440,6 @@
       "notes": null,
       "sport": "n/a",
       "start": "2026-11-27T09:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 5
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-27",
-      "end": "2026-11-27T15:30:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "1kq9o4r5gdb3q8vra9e3856231",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-27T13:30:00+02:00",
       "team_id": null,
       "week_key": "2026-11-22",
       "weekday": 5
@@ -1038,6 +679,21 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "איתן פרג",
+      "date": "2026-11-29",
+      "end": "2026-11-29T15:40:00+02:00",
+      "flags": null,
+      "id": "0607dvpebucve5jjtvss042eq6",
+      "location": "חמדיה",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-29T14:40:00+02:00",
+      "team_id": "T_068",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
       "coach_text": "יוגב פרטי",
       "date": "2026-11-29",
       "end": "2026-11-29T16:30:00+02:00",
@@ -1072,6 +728,23 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "עופר כספי",
+      "date": "2026-11-29",
+      "end": "2026-11-29T16:30:00+02:00",
+      "flags": null,
+      "id": "15kqaebm2gqavt5scr12rjc72i",
+      "location": "בית השיטה",
+      "notes": [
+        "חוג השלמה"
+      ],
+      "sport": "basketball",
+      "start": "2026-11-29T15:30:00+02:00",
+      "team_id": "T_082",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
       "coach_text": "עמית נרדע",
       "date": "2026-11-29",
       "end": "2026-11-29T18:00:00+02:00",
@@ -1084,21 +757,6 @@
       "sport": "basketball",
       "start": "2026-11-29T16:00:00+02:00",
       "team_id": "T_005",
-      "week_key": "2026-11-29",
-      "weekday": 0
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "בן רצין",
-      "date": "2026-11-29",
-      "end": "2026-11-29T17:00:00+02:00",
-      "flags": null,
-      "id": "49d69map39d6n29bsfv7p2un4j",
-      "location": "בית השיטה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-29T16:00:00+02:00",
-      "team_id": "T_069",
       "week_key": "2026-11-29",
       "weekday": 0
     },
@@ -1118,6 +776,21 @@
       "weekday": 0
     },
     {
+      "activity_type": "other_sport",
+      "coach_text": null,
+      "date": "2026-11-29",
+      "end": "2026-11-29T18:00:00+02:00",
+      "flags": null,
+      "id": "5dt2gmmhhldtloc2qjig6c60b4",
+      "location": "בית השיטה",
+      "notes": null,
+      "sport": "volleyball",
+      "start": "2026-11-29T16:30:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
       "activity_type": "training",
       "coach_text": "יובל בר לב",
       "date": "2026-11-29",
@@ -1129,6 +802,21 @@
       "sport": "basketball",
       "start": "2026-11-29T16:30:00+02:00",
       "team_id": "T_010",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "טל יזרעאלי",
+      "date": "2026-11-29",
+      "end": "2026-11-29T18:30:00+02:00",
+      "flags": null,
+      "id": "1dg9uk19h2ukmt1c43m5js49lg",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-29T16:30:00+02:00",
+      "team_id": "T_029",
       "week_key": "2026-11-29",
       "weekday": 0
     },
@@ -1183,23 +871,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "רועי שביט",
-      "date": "2026-11-29",
-      "end": "2026-11-29T18:00:00+02:00",
-      "flags": null,
-      "id": "33a2ifhdk222sa25osh3i3ls1d",
-      "location": "ביכורה",
-      "notes": [
-        "ג-ד בנים"
-      ],
-      "sport": "basketball",
-      "start": "2026-11-29T16:30:00+02:00",
-      "team_id": "T_114",
-      "week_key": "2026-11-29",
-      "weekday": 0
-    },
-    {
-      "activity_type": "training",
       "coach_text": "פז תשובה",
       "date": "2026-11-29",
       "end": "2026-11-29T18:00:00+02:00",
@@ -1210,21 +881,6 @@
       "sport": "basketball",
       "start": "2026-11-29T17:00:00+02:00",
       "team_id": "T_073",
-      "week_key": "2026-11-29",
-      "weekday": 0
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "נעה שמעוני/עדי פירסטנברג",
-      "date": "2026-11-29",
-      "end": "2026-11-29T19:00:00+02:00",
-      "flags": null,
-      "id": "6qabghg1fs7cf13f49d0kh2b1k",
-      "location": "מסילות",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-29T17:00:00+02:00",
-      "team_id": "T_117",
       "week_key": "2026-11-29",
       "weekday": 0
     },
@@ -1277,33 +933,36 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "טל יזרעאלי",
+      "coach_text": "רועי שביט )",
       "date": "2026-11-29",
-      "end": "2026-11-29T19:30:00+02:00",
+      "end": "2026-11-29T19:00:00+02:00",
       "flags": null,
-      "id": "1dg9uk19h2ukmt1c43m5js49lg",
-      "location": "גן נר",
-      "notes": null,
+      "id": "33a2ifhdk222sa25osh3i3ls1d",
+      "location": "ביכורה",
+      "notes": [
+        "ג-ד בנים",
+        "גיזרמו שוכמן מחליף וחד פעמי במקום 16:30"
+      ],
       "sport": "basketball",
       "start": "2026-11-29T17:30:00+02:00",
-      "team_id": "T_029",
+      "team_id": "T_114",
       "week_key": "2026-11-29",
       "weekday": 0
     },
     {
       "activity_type": "training",
-      "coach_text": "עמית נרדע",
+      "coach_text": "נעה שמעוני/עדי פירסטנברג",
       "date": "2026-11-29",
-      "end": "2026-11-29T19:00:00+02:00",
+      "end": "2026-11-29T19:30:00+02:00",
       "flags": null,
-      "id": "6pdtbam3sg3dnqjl40asm6qda7",
+      "id": "6qabghg1fs7cf13f49d0kh2b1k",
       "location": "ניר דוד",
       "notes": [
-        "ניר גוב מחליף"
+        "שעה וחצי"
       ],
       "sport": "basketball",
       "start": "2026-11-29T17:30:00+02:00",
-      "team_id": "T_035",
+      "team_id": "T_117",
       "week_key": "2026-11-29",
       "weekday": 0
     },
@@ -1355,13 +1014,47 @@
       "weekday": 0
     },
     {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-11-29",
+      "end": "2026-11-29T20:30:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "36t9cburgonm1uhh6eiv83nqaq",
+      "location": "חמדיה",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-11-29T18:30:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "עמית נרדע",
+      "date": "2026-11-29",
+      "end": "2026-11-29T20:00:00+02:00",
+      "flags": null,
+      "id": "6pdtbam3sg3dnqjl40asm6qda7",
+      "location": "גן נר",
+      "notes": [
+        "ניר גוב מחליף"
+      ],
+      "sport": "basketball",
+      "start": "2026-11-29T18:30:00+02:00",
+      "team_id": "T_035",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
       "activity_type": "training",
       "coach_text": "נתי כהן",
       "date": "2026-11-29",
       "end": "2026-11-29T20:30:00+02:00",
       "flags": null,
       "id": "1dapkv3v9toobar6bjl5p9k4p5",
-      "location": "מסילות",
+      "location": "ניר דוד",
       "notes": null,
       "sport": "basketball",
       "start": "2026-11-29T19:00:00+02:00",
@@ -1376,7 +1069,7 @@
       "end": "2026-11-29T20:30:00+02:00",
       "flags": null,
       "id": "6stq0uqvoq145b9q1i150blott",
-      "location": "ניר דוד",
+      "location": "מסילות",
       "notes": null,
       "sport": "basketball",
       "start": "2026-11-29T19:00:00+02:00",
@@ -1401,21 +1094,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "ניר גוב/יובל בר לב",
-      "date": "2026-11-29",
-      "end": "2026-11-29T21:30:00+02:00",
-      "flags": null,
-      "id": "0satku2u8va5o3nv2nj7cfjbd2",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-29T19:30:00+02:00",
-      "team_id": "T_039",
-      "week_key": "2026-11-29",
-      "weekday": 0
-    },
-    {
-      "activity_type": "training",
       "coach_text": "ירון רוטנברג",
       "date": "2026-11-29",
       "end": "2026-11-29T21:00:00+02:00",
@@ -1431,6 +1109,36 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "ניר גוב/יובל בר לב",
+      "date": "2026-11-29",
+      "end": "2026-11-29T22:00:00+02:00",
+      "flags": null,
+      "id": "0satku2u8va5o3nv2nj7cfjbd2",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-29T20:00:00+02:00",
+      "team_id": "T_039",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "גיזרמו שוכמן",
+      "date": "2026-11-29",
+      "end": "2026-11-29T22:00:00+02:00",
+      "flags": null,
+      "id": "37rh8h5eg492du9d07bv3t5hg0",
+      "location": "מסילות",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-29T20:30:00+02:00",
+      "team_id": "T_037",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
       "coach_text": "נתי כהן",
       "date": "2026-11-29",
       "end": "2026-11-29T22:00:00+02:00",
@@ -1441,6 +1149,23 @@
       "sport": "basketball",
       "start": "2026-11-29T20:30:00+02:00",
       "team_id": "T_064",
+      "week_key": "2026-11-29",
+      "weekday": 0
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-11-29",
+      "end": "2026-11-29T22:30:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "10e45l87qhmmenhaep4baunrbs",
+      "location": "בית השיטה",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-11-29T21:00:00+02:00",
+      "team_id": null,
       "week_key": "2026-11-29",
       "weekday": 0
     },
@@ -1491,6 +1216,38 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "עודד הנדלר",
+      "date": "2026-11-30",
+      "end": "2026-11-30T15:30:00+02:00",
+      "flags": null,
+      "id": "3fa0lfovpltv8ceq6qp2u2q48i",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-30T14:00:00+02:00",
+      "team_id": "T_057",
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "other_sport",
+      "coach_text": null,
+      "date": "2026-11-30",
+      "end": "2026-11-30T16:30:00+02:00",
+      "flags": null,
+      "id": "1um7t0ijimfij5r5uet513sogo",
+      "location": "עין חרוד",
+      "notes": [
+        "חצי אולם"
+      ],
+      "sport": "volleyball",
+      "start": "2026-11-30T15:00:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "training",
       "coach_text": "ברק וינריב",
       "date": "2026-11-30",
       "end": "2026-11-30T16:30:00+02:00",
@@ -1503,6 +1260,21 @@
       "sport": "basketball",
       "start": "2026-11-30T15:00:00+02:00",
       "team_id": "T_034",
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "עודד הנדלר",
+      "date": "2026-11-30",
+      "end": "2026-11-30T17:00:00+02:00",
+      "flags": null,
+      "id": "11k96tjad8jkhtlhdj2nu54oka",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-30T15:30:00+02:00",
+      "team_id": "T_062",
       "week_key": "2026-11-29",
       "weekday": 1
     },
@@ -1688,16 +1460,16 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "עדי פירסטנברג",
+      "coach_text": "סהר טיבי",
       "date": "2026-11-30",
-      "end": "2026-11-30T18:30:00+02:00",
+      "end": "2026-11-30T19:00:00+02:00",
       "flags": null,
-      "id": "5u1dghdkj7plgdf3e37u17pnu9",
-      "location": "ביכורה",
+      "id": "42saj2ts8ia2ta0qgfu9pm07vv",
+      "location": "גן נר",
       "notes": null,
       "sport": "basketball",
       "start": "2026-11-30T17:00:00+02:00",
-      "team_id": "T_015",
+      "team_id": "T_038",
       "week_key": "2026-11-29",
       "weekday": 1
     },
@@ -1828,6 +1600,36 @@
       "weekday": 1
     },
     {
+      "activity_type": "other_sport",
+      "coach_text": null,
+      "date": "2026-11-30",
+      "end": "2026-11-30T21:00:00+02:00",
+      "flags": null,
+      "id": "6lsg1ch19cda546uocc8qi265s",
+      "location": "בית השיטה",
+      "notes": null,
+      "sport": "volleyball",
+      "start": "2026-11-30T18:00:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "עדי פירסטנברג",
+      "date": "2026-11-30",
+      "end": "2026-11-30T19:30:00+02:00",
+      "flags": null,
+      "id": "5u1dghdkj7plgdf3e37u17pnu9",
+      "location": "ביכורה",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-30T18:00:00+02:00",
+      "team_id": "T_015",
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
       "activity_type": "training",
       "coach_text": "נעה שמעוני",
       "date": "2026-11-30",
@@ -1861,6 +1663,21 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "רועי שביט",
+      "date": "2026-11-30",
+      "end": "2026-11-30T20:00:00+02:00",
+      "flags": null,
+      "id": "456r2ucn3bmg95a57ha7u87kgv",
+      "location": "מעלה גלבוע",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-30T18:30:00+02:00",
+      "team_id": "T_126",
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "training",
       "coach_text": "יואב שנקמן/טל יזרעאלי",
       "date": "2026-11-30",
       "end": "2026-11-30T20:30:00+02:00",
@@ -1878,6 +1695,21 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "פלא תמיר",
+      "date": "2026-11-30",
+      "end": "2026-11-30T20:30:00+02:00",
+      "flags": null,
+      "id": "3klgfk3kna4d83l58mrtfdtidp",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-11-30T19:00:00+02:00",
+      "team_id": "T_061",
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "training",
       "coach_text": "יהלי שגב",
       "date": "2026-11-30",
       "end": "2026-11-30T20:30:00+02:00",
@@ -1888,6 +1720,23 @@
       "sport": "basketball",
       "start": "2026-11-30T19:00:00+02:00",
       "team_id": "T_063",
+      "week_key": "2026-11-29",
+      "weekday": 1
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-11-30",
+      "end": "2026-11-30T22:00:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "3a102f57o7p7ce40e4tsdjd54d",
+      "location": "בית אלפא",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-11-30T20:00:00+02:00",
+      "team_id": null,
       "week_key": "2026-11-29",
       "weekday": 1
     },
@@ -2192,6 +2041,23 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "רועי שביט",
+      "date": "2026-12-01",
+      "end": "2026-12-01T19:30:00+02:00",
+      "flags": null,
+      "id": "3480ih4se9njat368q3aoje1n6",
+      "location": "ביכורה",
+      "notes": [
+        "איתן בן עטיה מחליף"
+      ],
+      "sport": "basketball",
+      "start": "2026-12-01T18:00:00+02:00",
+      "team_id": "T_030",
+      "week_key": "2026-11-29",
+      "weekday": 2
+    },
+    {
+      "activity_type": "training",
       "coach_text": "יהלי שגב",
       "date": "2026-12-01",
       "end": "2026-12-01T19:30:00+02:00",
@@ -2208,21 +2074,6 @@
       "weekday": 2
     },
     {
-      "activity_type": "training",
-      "coach_text": "סהר טיבי",
-      "date": "2026-12-01",
-      "end": "2026-12-01T20:30:00+02:00",
-      "flags": null,
-      "id": "42saj2ts8ia2ta0qgfu9pm07vv",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-01T18:30:00+02:00",
-      "team_id": "T_038",
-      "week_key": "2026-11-29",
-      "weekday": 2
-    },
-    {
       "activity_type": "unknown",
       "coach_text": null,
       "date": "2026-12-01",
@@ -2232,7 +2083,9 @@
       ],
       "id": "68issm5nn82nnfp9ej59pqcr0t",
       "location": "עין חרוד",
-      "notes": null,
+      "notes": [
+        "בית שטורמן או בית שפרוני"
+      ],
       "sport": "unknown",
       "start": "2026-12-01T19:00:00+02:00",
       "team_id": null,
@@ -2273,6 +2126,21 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "איתן בן עטיה",
+      "date": "2026-12-01",
+      "end": "2026-12-01T21:30:00+02:00",
+      "flags": null,
+      "id": "7abaqecoq0ffipggpkgvr7e012",
+      "location": "ניר דוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-01T20:00:00+02:00",
+      "team_id": "T_127",
+      "week_key": "2026-11-29",
+      "weekday": 2
+    },
+    {
+      "activity_type": "training",
       "coach_text": "ניר גוב/יובל בר לב",
       "date": "2026-12-01",
       "end": "2026-12-01T22:30:00+02:00",
@@ -2283,21 +2151,6 @@
       "sport": "basketball",
       "start": "2026-12-01T20:30:00+02:00",
       "team_id": "T_039",
-      "week_key": "2026-11-29",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ירון רוטנברג",
-      "date": "2026-12-01",
-      "end": "2026-12-01T22:00:00+02:00",
-      "flags": null,
-      "id": "2138uicjsov8v9rbcq04jfn48k",
-      "location": "ניר דוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-01T20:30:00+02:00",
-      "team_id": "T_040",
       "week_key": "2026-11-29",
       "weekday": 2
     },
@@ -2409,6 +2262,21 @@
       "sport": "basketball",
       "start": "2026-12-02T15:00:00+02:00",
       "team_id": "T_018",
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "עודד הנדלר",
+      "date": "2026-12-02",
+      "end": "2026-12-02T16:30:00+02:00",
+      "flags": null,
+      "id": "08kakslh0khgf2jpjkp4kjcc3j",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-02T15:00:00+02:00",
+      "team_id": "T_057",
       "week_key": "2026-11-29",
       "weekday": 3
     },
@@ -2629,6 +2497,21 @@
       "weekday": 3
     },
     {
+      "activity_type": "other_sport",
+      "coach_text": null,
+      "date": "2026-12-02",
+      "end": "2026-12-02T21:00:00+02:00",
+      "flags": null,
+      "id": "593ibij9bfhtr2rv9l38du1h9m",
+      "location": "בית השיטה",
+      "notes": null,
+      "sport": "volleyball",
+      "start": "2026-12-02T17:30:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
       "activity_type": "training",
       "coach_text": "יוגב פרטי",
       "date": "2026-12-02",
@@ -2700,6 +2583,21 @@
       "sport": "basketball",
       "start": "2026-12-02T17:30:00+02:00",
       "team_id": "T_088",
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "רועי שביט",
+      "date": "2026-12-02",
+      "end": "2026-12-02T19:00:00+02:00",
+      "flags": null,
+      "id": "28j8rbomd98ekktjjen0108sla",
+      "location": "מעלה גלבוע",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-02T17:30:00+02:00",
+      "team_id": "T_126",
       "week_key": "2026-11-29",
       "weekday": 3
     },
@@ -2782,6 +2680,38 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "רועי שביט",
+      "date": "2026-12-02",
+      "end": "2026-12-02T20:00:00+02:00",
+      "flags": null,
+      "id": "7ioq0hu58cbt8im8s4lcij01mu",
+      "location": "ביכורה",
+      "notes": [
+        "איתן בן עטיה מחליף"
+      ],
+      "sport": "basketball",
+      "start": "2026-12-02T18:30:00+02:00",
+      "team_id": "T_030",
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "עדי גלמן",
+      "date": "2026-12-02",
+      "end": "2026-12-02T20:30:00+02:00",
+      "flags": null,
+      "id": "0idfa8jpmvc7rfnu1qm70vgbic",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-02T18:30:00+02:00",
+      "team_id": "T_032",
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
       "coach_text": "סהר טיבי",
       "date": "2026-12-02",
       "end": "2026-12-02T20:30:00+02:00",
@@ -2854,6 +2784,40 @@
       "sport": "basketball",
       "start": "2026-12-02T19:30:00+02:00",
       "team_id": "T_065",
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-12-02",
+      "end": "2026-12-02T22:00:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "0d84ep0hfai4nq1euc1fov5abj",
+      "location": "גבע",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-12-02T20:30:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-12-02",
+      "end": "2026-12-02T22:30:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "79349fvfpoo7lb9g9vt4da70ub",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-12-02T20:30:00+02:00",
+      "team_id": null,
       "week_key": "2026-11-29",
       "weekday": 3
     },
@@ -3185,6 +3149,21 @@
       "weekday": 4
     },
     {
+      "activity_type": "other_sport",
+      "coach_text": null,
+      "date": "2026-12-03",
+      "end": "2026-12-03T21:00:00+02:00",
+      "flags": null,
+      "id": "chj34o9kcop3ab9gcgrj2b9k68p30bb26osmcb9gc4qjcopk6thm6opp6o",
+      "location": "בית השיטה",
+      "notes": null,
+      "sport": "volleyball",
+      "start": "2026-12-03T18:00:00+02:00",
+      "team_id": null,
+      "week_key": "2026-11-29",
+      "weekday": 4
+    },
+    {
       "activity_type": "training",
       "coach_text": "עדי פירסטנברג",
       "date": "2026-12-03",
@@ -3233,6 +3212,36 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "עודד הנדלר",
+      "date": "2026-12-03",
+      "end": "2026-12-03T20:15:00+02:00",
+      "flags": null,
+      "id": "388jd52577siqrjvk3q734p48b",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-03T18:45:00+02:00",
+      "team_id": "T_057",
+      "week_key": "2026-11-29",
+      "weekday": 4
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "ירון רוטנברג",
+      "date": "2026-12-03",
+      "end": "2026-12-03T20:30:00+02:00",
+      "flags": null,
+      "id": "4r5a7s5hhq4ekp3g8ts1iipsjr",
+      "location": "עין חרוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-03T19:00:00+02:00",
+      "team_id": "T_040",
+      "week_key": "2026-11-29",
+      "weekday": 4
+    },
+    {
+      "activity_type": "training",
       "coach_text": "נתי כהן",
       "date": "2026-12-03",
       "end": "2026-12-03T20:30:00+02:00",
@@ -3263,33 +3272,48 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "ירון רוטנברג",
+      "coach_text": "עודד הנדלר",
       "date": "2026-12-03",
-      "end": "2026-12-03T22:30:00+02:00",
+      "end": "2026-12-03T21:45:00+02:00",
       "flags": null,
-      "id": "4r5a7s5hhq4ekp3g8ts1iipsjr",
-      "location": "ניר דוד",
-      "notes": [
-        "במקום רביעי כי אין אולם"
-      ],
+      "id": "0dl1fugrnv30l50ucjgnjqv5jo",
+      "location": "גן נר",
+      "notes": null,
       "sport": "basketball",
-      "start": "2026-12-03T21:00:00+02:00",
-      "team_id": "T_040",
+      "start": "2026-12-03T20:15:00+02:00",
+      "team_id": "T_062",
       "week_key": "2026-11-29",
       "weekday": 4
     },
     {
       "activity_type": "training",
-      "coach_text": "פלא תמיר",
+      "coach_text": "גילי בן זאב",
       "date": "2026-12-03",
-      "end": "2026-12-03T22:30:00+02:00",
+      "end": "2026-12-03T22:00:00+02:00",
       "flags": null,
-      "id": "67gfis42bdquvgc9apqnaa4rft",
-      "location": "עין חרוד",
+      "id": "0uep6f3q4o5e2b9qu68mdl8ctv",
+      "location": "ביכורה",
       "notes": null,
       "sport": "basketball",
+      "start": "2026-12-03T20:30:00+02:00",
+      "team_id": "T_124",
+      "week_key": "2026-11-29",
+      "weekday": 4
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-12-03",
+      "end": "2026-12-03T22:30:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "68ho64h34s6sb3pu3s67c7goqr",
+      "location": "בית השיטה",
+      "notes": null,
+      "sport": "unknown",
       "start": "2026-12-03T21:00:00+02:00",
-      "team_id": "T_061",
+      "team_id": null,
       "week_key": "2026-11-29",
       "weekday": 4
     },
@@ -3388,6 +3412,23 @@
       "sport": "basketball",
       "start": "2026-12-04T12:30:00+02:00",
       "team_id": "T_135",
+      "week_key": "2026-11-29",
+      "weekday": 5
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-12-04",
+      "end": "2026-12-04T15:30:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "1kq9o4r5gdb3q8vra9e3856231",
+      "location": "ביכורה",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-12-04T13:30:00+02:00",
+      "team_id": null,
       "week_key": "2026-11-29",
       "weekday": 5
     },
@@ -3531,6 +3572,21 @@
       "weekday": 6
     },
     {
+      "activity_type": "training",
+      "coach_text": "פלא תמיר",
+      "date": "2026-12-05",
+      "end": "2026-12-05T22:00:00+02:00",
+      "flags": null,
+      "id": "0l5lndf3dsbrcnmrvu7lh3tevp",
+      "location": "גבע",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-05T20:30:00+02:00",
+      "team_id": "T_076",
+      "week_key": "2026-11-29",
+      "weekday": 6
+    },
+    {
       "activity_type": "blocked_hall",
       "coach_text": null,
       "date": "2026-12-07",
@@ -3592,7 +3648,6 @@
     }
   ],
   "weeks": [
-    "2026-11-15",
     "2026-11-22",
     "2026-11-29",
     "2026-12-06",

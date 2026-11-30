@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:00:41Z",
+  "generated_at": "2026-11-30T16:40:55Z",
   "sessions": [
     {
       "activity_type": "blocked_hall",
@@ -2019,21 +2019,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "איתן בן עטיה",
-      "date": "2026-12-01",
-      "end": "2026-12-01T21:30:00+02:00",
-      "flags": null,
-      "id": "7abaqecoq0ffipggpkgvr7e012",
-      "location": "ניר דוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-01T20:00:00+02:00",
-      "team_id": "T_127",
-      "week_key": "2026-11-29",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
       "coach_text": "ניר גוב/יובל בר לב",
       "date": "2026-12-01",
       "end": "2026-12-01T22:30:00+02:00",
@@ -2044,6 +2029,21 @@
       "sport": "basketball",
       "start": "2026-12-01T20:30:00+02:00",
       "team_id": "T_039",
+      "week_key": "2026-11-29",
+      "weekday": 2
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "איתן בן עטיה",
+      "date": "2026-12-01",
+      "end": "2026-12-01T22:00:00+02:00",
+      "flags": null,
+      "id": "7abaqecoq0ffipggpkgvr7e012",
+      "location": "ניר דוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-01T20:30:00+02:00",
+      "team_id": "T_127",
       "week_key": "2026-11-29",
       "weekday": 2
     },

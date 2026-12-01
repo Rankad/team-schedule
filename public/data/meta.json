@@ -1,9 +1,9 @@
 {
-  "event_count": 227,
-  "generated_at": "2026-11-30T16:40:55Z",
+  "event_count": 223,
+  "generated_at": "2026-12-01T07:33:01Z",
   "source": "gcal-api",
   "window": {
-    "from": "2026-11-23",
-    "to": "2026-12-28"
+    "from": "2026-11-24",
+    "to": "2026-12-29"
   }
 }

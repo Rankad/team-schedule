@@ -1,130 +1,6 @@
 {
   "events": [
     {
-      "activity_type": "training",
-      "coach_text": "יוגב פרטי",
-      "date": "2026-11-24",
-      "end": "2026-11-24T16:30:00+02:00",
-      "flags": null,
-      "id": "7ck5eio23k7hlapi1c6g6c6116",
-      "location": "עין חרוד",
-      "notes": [
-        "חצי אולם"
-      ],
-      "sport": "basketball",
-      "start": "2026-11-24T15:00:00+02:00",
-      "team_id": "T_004",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "יובל בר לב",
-      "date": "2026-11-24",
-      "end": "2026-11-24T17:30:00+02:00",
-      "flags": null,
-      "id": "667v3avjdlp0ltrk0cct4adv0v",
-      "location": "דדו",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T16:00:00+02:00",
-      "team_id": "T_010",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "טל יזרעאלי",
-      "date": "2026-11-24",
-      "end": "2026-11-24T17:30:00+02:00",
-      "flags": null,
-      "id": "39mi71tsbqupmfel7kvp10k9km",
-      "location": "ניר דוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T16:00:00+02:00",
-      "team_id": "T_051",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
-      "date": "2026-11-24",
-      "end": "2026-11-24T18:30:00+02:00",
-      "flags": null,
-      "id": "3gmrvuivp4j77rsncooqv6qitt",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T16:30:00+02:00",
-      "team_id": "T_031",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "עמית נרדע",
-      "date": "2026-11-24",
-      "end": "2026-11-24T19:30:00+02:00",
-      "flags": null,
-      "id": "3lsjf70nnkn3m9q08hfstrtbrg",
-      "location": "אחווה נעורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T17:30:00+02:00",
-      "team_id": "T_005",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "נתי כהן",
-      "date": "2026-11-24",
-      "end": "2026-11-24T19:00:00+02:00",
-      "flags": null,
-      "id": "32a79v2k97j98lirnv6rnfokbd",
-      "location": "ניר דוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T17:30:00+02:00",
-      "team_id": "T_056",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "יהלי שגב",
-      "date": "2026-11-24",
-      "end": "2026-11-24T21:15:00+02:00",
-      "flags": null,
-      "id": "24oab5oqvm86mfjrasct7bf225",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-24T19:45:00+02:00",
-      "team_id": "T_063",
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-11-24",
-      "end": "2026-11-24T22:00:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "4nk1bpkt0bdj4v4avfk17uhdo5",
-      "location": "אומן",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-11-24T20:30:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 2
-    },
-    {
       "activity_type": "other_sport",
       "coach_text": null,
       "date": "2026-11-25",
@@ -2390,6 +2266,21 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "אור רותם",
+      "date": "2026-12-02",
+      "end": "2026-12-02T19:00:00+02:00",
+      "flags": null,
+      "id": "1g4pa84hk0oe3l3fia7u1io7f0",
+      "location": "ביכורה",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-02T17:30:00+02:00",
+      "team_id": "T_024",
+      "week_key": "2026-11-29",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
       "coach_text": "עדן אוריה",
       "date": "2026-12-02",
       "end": "2026-12-02T18:30:00+02:00",
@@ -2512,23 +2403,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "רועי שביט",
-      "date": "2026-12-02",
-      "end": "2026-12-02T20:00:00+02:00",
-      "flags": null,
-      "id": "7ioq0hu58cbt8im8s4lcij01mu",
-      "location": "ביכורה",
-      "notes": [
-        "איתן בן עטיה מחליף"
-      ],
-      "sport": "basketball",
-      "start": "2026-12-02T18:30:00+02:00",
-      "team_id": "T_030",
-      "week_key": "2026-11-29",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
       "coach_text": "עדי גלמן",
       "date": "2026-12-02",
       "end": "2026-12-02T20:30:00+02:00",
@@ -2589,16 +2463,18 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "אור רותם",
+      "coach_text": "רועי שביט",
       "date": "2026-12-02",
       "end": "2026-12-02T20:30:00+02:00",
       "flags": null,
-      "id": "1g4pa84hk0oe3l3fia7u1io7f0",
+      "id": "7ioq0hu58cbt8im8s4lcij01mu",
       "location": "ניר דוד",
-      "notes": null,
+      "notes": [
+        "איתן בן עטיה מחליף"
+      ],
       "sport": "basketball",
       "start": "2026-12-02T19:00:00+02:00",
-      "team_id": "T_024",
+      "team_id": "T_030",
       "week_key": "2026-11-29",
       "weekday": 3
     },
@@ -3168,7 +3044,7 @@
       "activity_type": "unknown",
       "coach_text": null,
       "date": "2026-12-04",
-      "end": "2026-12-04T15:00:00+02:00",
+      "end": "2026-12-04T15:30:00+02:00",
       "flags": [
         "unrecognized_title"
       ],
@@ -3212,6 +3088,36 @@
       "sport": "basketball",
       "start": "2026-12-04T10:00:00+02:00",
       "team_id": "T_042",
+      "week_key": "2026-11-29",
+      "weekday": 5
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "טל יזרעאלי",
+      "date": "2026-12-04",
+      "end": "2026-12-04T11:30:00+02:00",
+      "flags": null,
+      "id": "2d059l3n1o5p3p7qtmgrnfec6o",
+      "location": "אחווה נעורה",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-04T10:00:00+02:00",
+      "team_id": "T_059",
+      "week_key": "2026-11-29",
+      "weekday": 5
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "פלא תמיר",
+      "date": "2026-12-04",
+      "end": "2026-12-04T13:00:00+02:00",
+      "flags": null,
+      "id": "0l5lndf3dsbrcnmrvu7lh3tevp",
+      "location": "אחווה נעורה",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-04T11:30:00+02:00",
+      "team_id": "T_076",
       "week_key": "2026-11-29",
       "weekday": 5
     },
@@ -3350,7 +3256,7 @@
       "end": "2026-12-05T22:30:00+02:00",
       "flags": null,
       "id": "4hd70hb863ffjojgl4heqn22l0",
-      "location": "עין חרוד",
+      "location": "גן נר",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-05T20:30:00+02:00",
@@ -3365,7 +3271,7 @@
       "end": "2026-12-05T22:30:00+02:00",
       "flags": null,
       "id": "4tpgpfk281pbgf11hna50urtk9",
-      "location": "גן נר",
+      "location": "עין חרוד",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-05T20:30:00+02:00",
@@ -3385,36 +3291,6 @@
       "sport": "basketball",
       "start": "2026-12-05T20:30:00+02:00",
       "team_id": "T_040",
-      "week_key": "2026-11-29",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "טל יזרעאלי",
-      "date": "2026-12-05",
-      "end": "2026-12-05T22:00:00+02:00",
-      "flags": null,
-      "id": "2d059l3n1o5p3p7qtmgrnfec6o",
-      "location": "אחווה נעורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-05T20:30:00+02:00",
-      "team_id": "T_059",
-      "week_key": "2026-11-29",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "פלא תמיר",
-      "date": "2026-12-05",
-      "end": "2026-12-05T22:00:00+02:00",
-      "flags": null,
-      "id": "0l5lndf3dsbrcnmrvu7lh3tevp",
-      "location": "גבע",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-05T20:30:00+02:00",
-      "team_id": "T_076",
       "week_key": "2026-11-29",
       "weekday": 6
     },
@@ -3479,5 +3355,5 @@
       "weekday": 2
     }
   ],
-  "generated_at": "2026-12-01T07:33:01Z"
+  "generated_at": "2026-12-02T11:39:40Z"
 }

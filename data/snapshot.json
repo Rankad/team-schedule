@@ -1,98 +1,6 @@
 {
   "events": [
     {
-      "activity_type": "other_sport",
-      "coach_text": null,
-      "date": "2026-11-25",
-      "end": "2026-11-25T19:30:00+02:00",
-      "flags": null,
-      "id": "5lvs6c5h3pu1lvue90fqfcg715",
-      "location": "אומן",
-      "notes": [
-        "חצי אולם"
-      ],
-      "sport": "gymnastics",
-      "start": "2026-11-25T16:00:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "יובל בר לב",
-      "date": "2026-11-25",
-      "end": "2026-11-25T19:00:00+02:00",
-      "flags": null,
-      "id": "1v0sca4oa2jb4j0okdf1s1a0ig",
-      "location": "מגרש מקורה רם און",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T17:30:00+02:00",
-      "team_id": "T_049",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "רועי שביט",
-      "date": "2026-11-25",
-      "end": "2026-11-25T21:00:00+02:00",
-      "flags": null,
-      "id": "5e93qb4f1em4303f31hhpm0f9p",
-      "location": "מסילות",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T19:30:00+02:00",
-      "team_id": "T_030",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "גיזרמו שוכמן",
-      "date": "2026-11-25",
-      "end": "2026-11-25T22:00:00+02:00",
-      "flags": null,
-      "id": "4v9fj5k70lipeks3sa24ei3970",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T20:30:00+02:00",
-      "team_id": "T_037",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ניר גוב/יובל בר לב",
-      "date": "2026-11-25",
-      "end": "2026-11-25T22:30:00+02:00",
-      "flags": null,
-      "id": "1f7ub5eme5lto7puu79df63992",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T20:30:00+02:00",
-      "team_id": "T_039",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "דגן יבזורי",
-      "date": "2026-11-25",
-      "end": "2026-11-25T22:30:00+02:00",
-      "flags": null,
-      "id": "6jretf3k0ubc1v2p7fkgo64b2r",
-      "location": "דדו",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-25T20:30:00+02:00",
-      "team_id": "T_136",
-      "week_key": "2026-11-22",
-      "weekday": 3
-    },
-    {
       "activity_type": "blocked_hall",
       "coach_text": null,
       "date": "2026-11-26",
@@ -3355,5 +3263,5 @@
       "weekday": 2
     }
   ],
-  "generated_at": "2026-12-02T11:39:40Z"
+  "generated_at": "2026-12-03T15:42:51Z"
 }

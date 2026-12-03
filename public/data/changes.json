@@ -4,209 +4,67 @@
       "kind": "removed",
       "new": null,
       "old": {
-        "end": "2026-11-24T21:15:00+02:00",
+        "end": "2026-11-25T22:30:00+02:00",
+        "location": "עין חרוד",
+        "start": "2026-11-25T20:30:00+02:00",
+        "team_id": "T_039"
+      },
+      "session_id": "1f7ub5eme5lto7puu79df63992",
+      "team_id": "T_039",
+      "week_key": "2026-11-22"
+    },
+    {
+      "kind": "removed",
+      "new": null,
+      "old": {
+        "end": "2026-11-25T19:00:00+02:00",
+        "location": "מגרש מקורה רם און",
+        "start": "2026-11-25T17:30:00+02:00",
+        "team_id": "T_049"
+      },
+      "session_id": "1v0sca4oa2jb4j0okdf1s1a0ig",
+      "team_id": "T_049",
+      "week_key": "2026-11-22"
+    },
+    {
+      "kind": "removed",
+      "new": null,
+      "old": {
+        "end": "2026-11-25T22:00:00+02:00",
         "location": "ביכורה",
-        "start": "2026-11-24T19:45:00+02:00",
-        "team_id": "T_063"
+        "start": "2026-11-25T20:30:00+02:00",
+        "team_id": "T_037"
       },
-      "session_id": "24oab5oqvm86mfjrasct7bf225",
-      "team_id": "T_063",
+      "session_id": "4v9fj5k70lipeks3sa24ei3970",
+      "team_id": "T_037",
       "week_key": "2026-11-22"
     },
     {
       "kind": "removed",
       "new": null,
       "old": {
-        "end": "2026-11-24T19:00:00+02:00",
-        "location": "ניר דוד",
-        "start": "2026-11-24T17:30:00+02:00",
-        "team_id": "T_056"
+        "end": "2026-11-25T21:00:00+02:00",
+        "location": "מסילות",
+        "start": "2026-11-25T19:30:00+02:00",
+        "team_id": "T_030"
       },
-      "session_id": "32a79v2k97j98lirnv6rnfokbd",
-      "team_id": "T_056",
+      "session_id": "5e93qb4f1em4303f31hhpm0f9p",
+      "team_id": "T_030",
       "week_key": "2026-11-22"
     },
     {
       "kind": "removed",
       "new": null,
       "old": {
-        "end": "2026-11-24T17:30:00+02:00",
-        "location": "ניר דוד",
-        "start": "2026-11-24T16:00:00+02:00",
-        "team_id": "T_051"
-      },
-      "session_id": "39mi71tsbqupmfel7kvp10k9km",
-      "team_id": "T_051",
-      "week_key": "2026-11-22"
-    },
-    {
-      "kind": "removed",
-      "new": null,
-      "old": {
-        "end": "2026-11-24T18:30:00+02:00",
-        "location": "עין חרוד",
-        "start": "2026-11-24T16:30:00+02:00",
-        "team_id": "T_031"
-      },
-      "session_id": "3gmrvuivp4j77rsncooqv6qitt",
-      "team_id": "T_031",
-      "week_key": "2026-11-22"
-    },
-    {
-      "kind": "removed",
-      "new": null,
-      "old": {
-        "end": "2026-11-24T19:30:00+02:00",
-        "location": "אחווה נעורה",
-        "start": "2026-11-24T17:30:00+02:00",
-        "team_id": "T_005"
-      },
-      "session_id": "3lsjf70nnkn3m9q08hfstrtbrg",
-      "team_id": "T_005",
-      "week_key": "2026-11-22"
-    },
-    {
-      "kind": "removed",
-      "new": null,
-      "old": {
-        "end": "2026-11-24T17:30:00+02:00",
+        "end": "2026-11-25T22:30:00+02:00",
         "location": "דדו",
-        "start": "2026-11-24T16:00:00+02:00",
-        "team_id": "T_010"
+        "start": "2026-11-25T20:30:00+02:00",
+        "team_id": "T_136"
       },
-      "session_id": "667v3avjdlp0ltrk0cct4adv0v",
-      "team_id": "T_010",
+      "session_id": "6jretf3k0ubc1v2p7fkgo64b2r",
+      "team_id": "T_136",
       "week_key": "2026-11-22"
-    },
-    {
-      "kind": "removed",
-      "new": null,
-      "old": {
-        "end": "2026-11-24T16:30:00+02:00",
-        "location": "עין חרוד",
-        "start": "2026-11-24T15:00:00+02:00",
-        "team_id": "T_004"
-      },
-      "session_id": "7ck5eio23k7hlapi1c6g6c6116",
-      "team_id": "T_004",
-      "week_key": "2026-11-22"
-    },
-    {
-      "kind": "location_changed",
-      "new": {
-        "location": "אחווה נעורה"
-      },
-      "old": {
-        "location": "גבע"
-      },
-      "session_id": "0l5lndf3dsbrcnmrvu7lh3tevp",
-      "team_id": "T_076",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "time_changed",
-      "new": {
-        "end": "2026-12-04T13:00:00+02:00",
-        "start": "2026-12-04T11:30:00+02:00"
-      },
-      "old": {
-        "end": "2026-12-05T22:00:00+02:00",
-        "start": "2026-12-05T20:30:00+02:00"
-      },
-      "session_id": "0l5lndf3dsbrcnmrvu7lh3tevp",
-      "team_id": "T_076",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "location_changed",
-      "new": {
-        "location": "ביכורה"
-      },
-      "old": {
-        "location": "ניר דוד"
-      },
-      "session_id": "1g4pa84hk0oe3l3fia7u1io7f0",
-      "team_id": "T_024",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "time_changed",
-      "new": {
-        "end": "2026-12-02T19:00:00+02:00",
-        "start": "2026-12-02T17:30:00+02:00"
-      },
-      "old": {
-        "end": "2026-12-02T20:30:00+02:00",
-        "start": "2026-12-02T19:00:00+02:00"
-      },
-      "session_id": "1g4pa84hk0oe3l3fia7u1io7f0",
-      "team_id": "T_024",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "time_changed",
-      "new": {
-        "end": "2026-12-04T11:30:00+02:00",
-        "start": "2026-12-04T10:00:00+02:00"
-      },
-      "old": {
-        "end": "2026-12-05T22:00:00+02:00",
-        "start": "2026-12-05T20:30:00+02:00"
-      },
-      "session_id": "2d059l3n1o5p3p7qtmgrnfec6o",
-      "team_id": "T_059",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "location_changed",
-      "new": {
-        "location": "גן נר"
-      },
-      "old": {
-        "location": "עין חרוד"
-      },
-      "session_id": "4hd70hb863ffjojgl4heqn22l0",
-      "team_id": "T_031",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "location_changed",
-      "new": {
-        "location": "עין חרוד"
-      },
-      "old": {
-        "location": "גן נר"
-      },
-      "session_id": "4tpgpfk281pbgf11hna50urtk9",
-      "team_id": "T_038",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "location_changed",
-      "new": {
-        "location": "ניר דוד"
-      },
-      "old": {
-        "location": "ביכורה"
-      },
-      "session_id": "7ioq0hu58cbt8im8s4lcij01mu",
-      "team_id": "T_030",
-      "week_key": "2026-11-29"
-    },
-    {
-      "kind": "time_changed",
-      "new": {
-        "end": "2026-12-02T20:30:00+02:00",
-        "start": "2026-12-02T19:00:00+02:00"
-      },
-      "old": {
-        "end": "2026-12-02T20:00:00+02:00",
-        "start": "2026-12-02T18:30:00+02:00"
-      },
-      "session_id": "7ioq0hu58cbt8im8s4lcij01mu",
-      "team_id": "T_030",
-      "week_key": "2026-11-29"
     }
   ],
-  "generated_at": "2026-12-02T11:39:40Z"
+  "generated_at": "2026-12-03T15:42:51Z"
 }

@@ -3,51 +3,6 @@
     {
       "activity_type": "blocked_hall",
       "coach_text": null,
-      "date": "2026-11-26",
-      "end": "2026-11-26T20:30:00+02:00",
-      "flags": null,
-      "id": "78k16qeclbf2e0h7cq93qn8od0",
-      "location": "אומן",
-      "notes": null,
-      "sport": "n/a",
-      "start": "2026-11-26T15:30:00+02:00",
-      "team_id": null,
-      "week_key": "2026-11-22",
-      "weekday": 4
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "תמיר פינטל",
-      "date": "2026-11-26",
-      "end": "2026-11-26T19:00:00+02:00",
-      "flags": null,
-      "id": "76v43425av6inphhri2rg6d6c1",
-      "location": "גבע",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-26T17:30:00+02:00",
-      "team_id": "T_025",
-      "week_key": "2026-11-22",
-      "weekday": 4
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "טל יזרעאלי",
-      "date": "2026-11-26",
-      "end": "2026-11-26T21:00:00+02:00",
-      "flags": null,
-      "id": "4a2v7tkdsgcchtduvntiv9tgu7",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-11-26T19:00:00+02:00",
-      "team_id": "T_029",
-      "week_key": "2026-11-22",
-      "weekday": 4
-    },
-    {
-      "activity_type": "blocked_hall",
-      "coach_text": null,
       "date": "2026-11-27",
       "end": "2026-11-27T14:00:00+02:00",
       "flags": null,
@@ -3263,5 +3218,5 @@
       "weekday": 2
     }
   ],
-  "generated_at": "2026-12-03T15:42:51Z"
+  "generated_at": "2026-12-04T09:07:40Z"
 }

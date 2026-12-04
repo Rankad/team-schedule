@@ -1,31 +1,4 @@
 {
-  "changes": [
-    {
-      "kind": "removed",
-      "new": null,
-      "old": {
-        "end": "2026-11-26T21:00:00+02:00",
-        "location": "עין חרוד",
-        "start": "2026-11-26T19:00:00+02:00",
-        "team_id": "T_029"
-      },
-      "session_id": "4a2v7tkdsgcchtduvntiv9tgu7",
-      "team_id": "T_029",
-      "week_key": "2026-11-22"
-    },
-    {
-      "kind": "removed",
-      "new": null,
-      "old": {
-        "end": "2026-11-26T19:00:00+02:00",
-        "location": "גבע",
-        "start": "2026-11-26T17:30:00+02:00",
-        "team_id": "T_025"
-      },
-      "session_id": "76v43425av6inphhri2rg6d6c1",
-      "team_id": "T_025",
-      "week_key": "2026-11-22"
-    }
-  ],
-  "generated_at": "2026-12-04T09:07:40Z"
+  "changes": [],
+  "generated_at": "2026-12-04T21:24:58Z"
 }

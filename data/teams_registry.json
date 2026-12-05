@@ -1158,5 +1158,29 @@
     "tier": "לאומית",
     "sport": "basketball",
     "first_seen": "2026-11-29"
+  },
+  "T_146": {
+    "normalized_name": "מחנה חנוכה 2026 טרום קט סל",
+    "display_name": "מחנה חנוכה 2026-טרום קט סל",
+    "category": "pre_mini",
+    "tier": null,
+    "sport": "basketball",
+    "first_seen": "2026-12-06"
+  },
+  "T_147": {
+    "normalized_name": "מחנה חנוכה 2026 קט סל א ב בנים",
+    "display_name": "מחנה חנוכה 2026- קט סל א/ב בנים",
+    "category": "mini_a",
+    "tier": null,
+    "sport": "basketball",
+    "first_seen": "2026-12-06"
+  },
+  "T_148": {
+    "normalized_name": "ניקיון אולם עין חרוד לאחר מחנה",
+    "display_name": "ניקיון אולם עין חרוד לאחר מחנה",
+    "category": null,
+    "tier": null,
+    "sport": "basketball",
+    "first_seen": "2026-12-06"
   }
 }

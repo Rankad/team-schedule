@@ -371,12 +371,11 @@
   {
     "category": "women",
     "coaches": [
-      "אימון קליעות יום משחק",
       "אימון רשות",
-      "יונתן אורן"
+      "ברק וינריב"
     ],
     "display_name": "נשים לאומית",
-    "sample_note": "ברק וינריב מחליף, חצי שעה ראשונה חדר כושר",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_043",
     "tier": "לאומית"
@@ -850,6 +849,18 @@
     "tier": null
   },
   {
+    "category": "girls_youth",
+    "coaches": [
+      "ברק וינריב",
+      "עדי גלמן"
+    ],
+    "display_name": "נערות א על/נערות ב על",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_099",
+    "tier": "על"
+  },
+  {
     "category": "recreational",
     "coaches": [
       "איתן פרג"
@@ -1000,7 +1011,7 @@
       "עדי גלמן"
     ],
     "display_name": "נערות ב על/ילדות א בוגרות מי שרשאיות",
-    "sample_note": "נעה שמעוני מחליפה",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_125",
     "tier": "על"
@@ -1025,6 +1036,17 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_127",
+    "tier": null
+  },
+  {
+    "category": null,
+    "coaches": [
+      "חוליו שוכמן"
+    ],
+    "display_name": "ניקיון אולם לפני משחק",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_129",
     "tier": null
   },
   {
@@ -1123,5 +1145,34 @@
     "sport": "basketball",
     "team_id": "T_145",
     "tier": "לאומית"
+  },
+  {
+    "category": "pre_mini",
+    "coaches": [],
+    "display_name": "מחנה חנוכה 2026-טרום קט סל",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_146",
+    "tier": null
+  },
+  {
+    "category": "mini_a",
+    "coaches": [],
+    "display_name": "מחנה חנוכה 2026- קט סל א/ב בנים",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_147",
+    "tier": null
+  },
+  {
+    "category": null,
+    "coaches": [
+      "חוליו"
+    ],
+    "display_name": "ניקיון אולם עין חרוד לאחר מחנה",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_148",
+    "tier": null
   }
 ]

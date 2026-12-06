@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:57:22Z",
+  "generated_at": "2026-12-06T14:14:50Z",
   "sessions": [
     {
       "activity_type": "blocked_hall",
@@ -3520,6 +3520,21 @@
       "sport": "basketball",
       "start": "2026-12-12T18:30:00+02:00",
       "team_id": "T_043",
+      "week_key": "2026-12-06",
+      "weekday": 6
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "נתי כהן",
+      "date": "2026-12-12",
+      "end": "2026-12-12T20:00:00+02:00",
+      "flags": null,
+      "id": "5faphpjpbok02svradetdi3p06",
+      "location": "ניר דוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-12T18:30:00+02:00",
+      "team_id": "T_064",
       "week_key": "2026-12-06",
       "weekday": 6
     },

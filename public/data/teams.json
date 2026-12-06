@@ -284,7 +284,7 @@
       "עמית נרדע"
     ],
     "display_name": "נוער ארצית",
-    "sample_note": "ניר גוב מחליף",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_035",
     "tier": "ארצית"
@@ -569,39 +569,6 @@
     "tier": null
   },
   {
-    "category": "recreational",
-    "coaches": [
-      "איתן פרג"
-    ],
-    "display_name": "חוג דקלים א-ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_068",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "איתן פרג"
-    ],
-    "display_name": "חוגי מולדת/רמת צבי א-ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_071",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "פז תשובה"
-    ],
-    "display_name": "חוגי בנות שלפים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_073",
-    "tier": null
-  },
-  {
     "category": "pre_mini",
     "coaches": [
       "פז תשובה"
@@ -610,17 +577,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_074",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "ירון רוטנברג"
-    ],
-    "display_name": "חוגי בנות מבוגרות",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_075",
     "tier": null
   },
   {
@@ -674,7 +630,7 @@
       "עופר כספי"
     ],
     "display_name": "חוגי בנות בית השיטה",
-    "sample_note": "חוג השלמה",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_082",
     "tier": null
@@ -962,8 +918,7 @@
   {
     "category": "pre_mini",
     "coaches": [
-      "רועי שביט",
-      "רועי שביט )"
+      "רועי שביט"
     ],
     "display_name": "טרום עין הנציב/ביכורה",
     "sample_note": "ג-ד בנים",
@@ -978,20 +933,9 @@
       "עדי פירסטנברג"
     ],
     "display_name": "ילדות א בוגרות/ילדות א צעירות",
-    "sample_note": "שעה וחצי",
-    "sport": "basketball",
-    "team_id": "T_117",
-    "tier": null
-  },
-  {
-    "category": null,
-    "coaches": [
-      "חוליו שוכמן"
-    ],
-    "display_name": "ניקיון אולם עין חרוד לפני משחק",
     "sample_note": null,
     "sport": "basketball",
-    "team_id": "T_122",
+    "team_id": "T_117",
     "tier": null
   },
   {

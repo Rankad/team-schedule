@@ -111,28 +111,6 @@
     "tier": null
   },
   {
-    "category": "girls_kids",
-    "coaches": [
-      "עדי פירסטנברג"
-    ],
-    "display_name": "ילדות א צעירות",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_015",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "יהלי שגב"
-    ],
-    "display_name": "חוגי שלפים/רשפים/שלוחות א/ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_016",
-    "tier": null
-  },
-  {
     "category": "pre_mini",
     "coaches": [
       "עופר כספי"
@@ -288,17 +266,6 @@
     "sport": "basketball",
     "team_id": "T_035",
     "tier": "ארצית"
-  },
-  {
-    "category": "girls_kids",
-    "coaches": [
-      "נעה שמעוני"
-    ],
-    "display_name": "ילדות א בוגרות",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_036",
-    "tier": null
   },
   {
     "category": "juniors",
@@ -514,17 +481,6 @@
     "tier": null
   },
   {
-    "category": "youth_9",
-    "coaches": [
-      "פלא תמיר"
-    ],
-    "display_name": "נערים ט מערב",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_061",
-    "tier": null
-  },
-  {
     "category": "mini_a",
     "coaches": [
       "עודד הנדלר"
@@ -533,17 +489,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_062",
-    "tier": null
-  },
-  {
-    "category": "kids_b",
-    "coaches": [
-      "יהלי שגב"
-    ],
-    "display_name": "ילדים ב מזרח",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_063",
     "tier": null
   },
   {
@@ -604,29 +549,6 @@
   {
     "category": "recreational",
     "coaches": [
-      "רועי שביט"
-    ],
-    "display_name": "חוגי ביכורה בנים א/ב",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_080",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "גיאלי דבורי",
-      "עופרי שרבף"
-    ],
-    "display_name": "חוגי בנות בית אלפא/חפציבה/ניר דוד/מסילות",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_081",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
       "עופר כספי"
     ],
     "display_name": "חוגי בנות בית השיטה",
@@ -659,29 +581,6 @@
     "tier": null
   },
   {
-    "category": "recreational",
-    "coaches": [
-      "רותם הטב",
-      "שקד היימן"
-    ],
-    "display_name": "חוגי בנות שקד",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_085",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "בן רצין"
-    ],
-    "display_name": "חוגי בית אלפא/חפציבה א/ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_086",
-    "tier": null
-  },
-  {
     "category": "pre_mini",
     "coaches": [
       "יהלי שגב"
@@ -702,29 +601,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_088",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "רועי שביט"
-    ],
-    "display_name": "חוגי בנים מעלה גלבוע/מיטל/מירב א-ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_089",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "גאיה ליכטר",
-      "גיאלי דבורי"
-    ],
-    "display_name": "חוגי בנות מולדת/רמת צבי",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_090",
     "tier": null
   },
   {

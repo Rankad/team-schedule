@@ -1,27 +1,5 @@
 [
   {
-    "category": "recreational",
-    "coaches": [
-      "נעה שמעוני"
-    ],
-    "display_name": "חוגי בנות דדו",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_001",
-    "tier": null
-  },
-  {
-    "category": "mini_a",
-    "coaches": [
-      "יוגב פרטי"
-    ],
-    "display_name": "קט סל א חרוד",
-    "sample_note": "חצי אולם",
-    "sport": "basketball",
-    "team_id": "T_004",
-    "tier": null
-  },
-  {
     "category": "kids",
     "coaches": [
       "עמית נרדע"
@@ -33,29 +11,6 @@
     "tier": "לאומית"
   },
   {
-    "category": "pre_mini",
-    "coaches": [
-      "פז תשובה",
-      "שירה לוי"
-    ],
-    "display_name": "טרום קט סל בנות מרכז",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_006",
-    "tier": null
-  },
-  {
-    "category": "pre_mini",
-    "coaches": [
-      "עדן אוריה"
-    ],
-    "display_name": "טרום קט סל כפר יחזקאל/גבע/גדעונה",
-    "sample_note": "כיתות ג-ד",
-    "sport": "basketball",
-    "team_id": "T_008",
-    "tier": null
-  },
-  {
     "category": "girls_youth",
     "coaches": [
       "ברק וינריב"
@@ -65,72 +20,6 @@
     "sport": "basketball",
     "team_id": "T_009",
     "tier": "על"
-  },
-  {
-    "category": "mini_a",
-    "coaches": [
-      "יובל בר לב"
-    ],
-    "display_name": "קט סל א דדו",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_010",
-    "tier": null
-  },
-  {
-    "category": "mini_b",
-    "coaches": [
-      "עדי גלמן"
-    ],
-    "display_name": "קט סל ב בנות",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_011",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "יהלי שגב"
-    ],
-    "display_name": "חוגי גן חובה שלפים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_012",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "בן רצין"
-    ],
-    "display_name": "חוגי גוש חרוד א-ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_014",
-    "tier": null
-  },
-  {
-    "category": "pre_mini",
-    "coaches": [
-      "עופר כספי"
-    ],
-    "display_name": "טרום קט סל בנות מערב",
-    "sample_note": "חצי אולם",
-    "sport": "basketball",
-    "team_id": "T_017",
-    "tier": null
-  },
-  {
-    "category": "mini_b",
-    "coaches": [
-      "טל גילת"
-    ],
-    "display_name": "קט סל ב חרוד",
-    "sample_note": "חצי אולם",
-    "sport": "basketball",
-    "team_id": "T_018",
-    "tier": null
   },
   {
     "category": "mini_b",
@@ -146,79 +35,12 @@
   {
     "category": "recreational",
     "coaches": [
-      "עלמה כהן",
-      "שירה לוי"
-    ],
-    "display_name": "חוגי בנות גוש חרוד",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_020",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "בן רצין"
-    ],
-    "display_name": "חוגי גוש חרוד גן חובה",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_022",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
       "אילון סלוס"
     ],
     "display_name": "חוגי צרכים מיוחדים",
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_023",
-    "tier": null
-  },
-  {
-    "category": "kids_a",
-    "coaches": [
-      "אור רותם"
-    ],
-    "display_name": "ילדים א מזרח",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_024",
-    "tier": null
-  },
-  {
-    "category": "kids_a",
-    "coaches": [
-      "תמיר פינטל"
-    ],
-    "display_name": "ילדים א מערב",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_025",
-    "tier": null
-  },
-  {
-    "category": "kids_a",
-    "coaches": [
-      "טל יזרעאלי"
-    ],
-    "display_name": "ילדים א צעירים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_029",
-    "tier": null
-  },
-  {
-    "category": "kids_b",
-    "coaches": [
-      "רועי שביט"
-    ],
-    "display_name": "ילדים ב שקד",
-    "sample_note": "איתן בן עטיה מחליף",
-    "sport": "basketball",
-    "team_id": "T_030",
     "tier": null
   },
   {
@@ -244,17 +66,6 @@
     "sport": "basketball",
     "team_id": "T_032",
     "tier": "על"
-  },
-  {
-    "category": "juniors",
-    "coaches": [
-      "עמית נרדע"
-    ],
-    "display_name": "נוער ארצית",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_035",
-    "tier": "ארצית"
   },
   {
     "category": "juniors",
@@ -481,28 +292,6 @@
     "tier": null
   },
   {
-    "category": "youth_9",
-    "coaches": [
-      "אילן היימן"
-    ],
-    "display_name": "נערים ט שקד",
-    "sample_note": "מור קיקו מחליף",
-    "sport": "basketball",
-    "team_id": "T_065",
-    "tier": null
-  },
-  {
-    "category": "pre_mini",
-    "coaches": [
-      "פז תשובה"
-    ],
-    "display_name": "טרום בנות קט סל מזרח",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_074",
-    "tier": null
-  },
-  {
     "category": "juniors",
     "coaches": [
       "פלא תמיר"
@@ -514,17 +303,6 @@
     "tier": null
   },
   {
-    "category": "pre_mini",
-    "coaches": [
-      "טל גילת"
-    ],
-    "display_name": "טרום גוש חרוד",
-    "sample_note": "כיתות ג-ד",
-    "sport": "basketball",
-    "team_id": "T_079",
-    "tier": null
-  },
-  {
     "category": "recreational",
     "coaches": [
       "עופר כספי"
@@ -533,52 +311,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_082",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "רתם הטב",
-      "שקד היימן"
-    ],
-    "display_name": "חוגי בנות מעלה גלבוע",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_083",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "עדן אוריה"
-    ],
-    "display_name": "חוגי בנים א-ג כפר יחזקאל/גדעונה/גבע",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_084",
-    "tier": null
-  },
-  {
-    "category": "pre_mini",
-    "coaches": [
-      "יהלי שגב"
-    ],
-    "display_name": "טרום קט סל רימון",
-    "sample_note": "כיתות ג-ד",
-    "sport": "basketball",
-    "team_id": "T_087",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "רתם הטב",
-      "שקד היימן"
-    ],
-    "display_name": "חוגי בנות מירב",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_088",
     "tier": null
   },
   {
@@ -603,39 +335,6 @@
     "sport": "basketball",
     "team_id": "T_099",
     "tier": "על"
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "איתן פרג"
-    ],
-    "display_name": "חוגי בנים עין הנציב א/ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_100",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "יהלי שגב"
-    ],
-    "display_name": "חוגי שלפים/רשפים/שלוחות בנים א/ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_101",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "איתן פרג"
-    ],
-    "display_name": "חוגי טירת צבי בנים א/ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_102",
-    "tier": null
   },
   {
     "category": "recreational",
@@ -729,17 +428,6 @@
   {
     "category": null,
     "coaches": [
-      "רועי שביט"
-    ],
-    "display_name": "ה-ו מעלה גלבוע",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_126",
-    "tier": null
-  },
-  {
-    "category": null,
-    "coaches": [
       "חוליו שוכמן"
     ],
     "display_name": "ניקיון אולם לפני משחק",
@@ -768,28 +456,6 @@
     "sample_note": "בניר דוד ובשעה 12:30",
     "sport": "basketball",
     "team_id": "T_135",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "אילון סלוס"
-    ],
-    "display_name": "חוגי צרכים מיוחדים כללי",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_137",
-    "tier": null
-  },
-  {
-    "category": "pre_mini",
-    "coaches": [
-      "רועי שביט"
-    ],
-    "display_name": "טרום קט סל עין הנציב/ביכורה",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_140",
     "tier": null
   },
   {
@@ -832,18 +498,6 @@
     "sport": "basketball",
     "team_id": "T_144",
     "tier": null
-  },
-  {
-    "category": "juniors",
-    "coaches": [
-      "טל יזרעאלי",
-      "יואב שנקמן"
-    ],
-    "display_name": "נוער על/נוער לאומית",
-    "sample_note": "ללא יב עמק חרוד שבטיול שנתי",
-    "sport": "basketball",
-    "team_id": "T_145",
-    "tier": "לאומית"
   },
   {
     "category": "pre_mini",

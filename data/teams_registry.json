@@ -1182,5 +1182,21 @@
     "tier": null,
     "sport": "basketball",
     "first_seen": "2026-12-06"
+  },
+  "T_149": {
+    "normalized_name": "חור בגרב עין חרוד",
+    "display_name": "חור בגרב עין חרוד",
+    "category": null,
+    "tier": null,
+    "sport": "basketball",
+    "first_seen": "2026-12-18"
+  },
+  "T_150": {
+    "normalized_name": "נערות א על + נשים לאומית",
+    "display_name": "נערות א על + נשים לאומית",
+    "category": "girls_youth",
+    "tier": "לאומית",
+    "sport": "basketball",
+    "first_seen": "2026-12-19"
   }
 }

@@ -235,6 +235,17 @@
     "tier": null
   },
   {
+    "category": "kids_b",
+    "coaches": [
+      "רועי שביט"
+    ],
+    "display_name": "ילדים ב שקד",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_030",
+    "tier": null
+  },
+  {
     "category": "juniors",
     "coaches": [
       "טל גילת",
@@ -450,6 +461,17 @@
     "tier": null
   },
   {
+    "category": "mini_a",
+    "coaches": [
+      "נתי כהן"
+    ],
+    "display_name": "קט סל א שקד",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_056",
+    "tier": null
+  },
+  {
     "category": "mini_b",
     "coaches": [
       "עודד הנדלר"
@@ -494,6 +516,17 @@
     "tier": null
   },
   {
+    "category": "youth_9",
+    "coaches": [
+      "פלא תמיר"
+    ],
+    "display_name": "נערים ט מערב",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_061",
+    "tier": null
+  },
+  {
     "category": "mini_a",
     "coaches": [
       "עודד הנדלר"
@@ -524,6 +557,18 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_064",
+    "tier": null
+  },
+  {
+    "category": "youth_9",
+    "coaches": [
+      "אילן היימן",
+      "אילן היימן +רשאים מילדים א מזרח"
+    ],
+    "display_name": "נערים ט שקד",
+    "sample_note": "מור קיקו מחליף",
+    "sport": "basketball",
+    "team_id": "T_065",
     "tier": null
   },
   {
@@ -582,17 +627,6 @@
     "tier": null
   },
   {
-    "category": "juniors",
-    "coaches": [
-      "פלא תמיר"
-    ],
-    "display_name": "נוער מערב",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_076",
-    "tier": null
-  },
-  {
     "category": "pre_mini",
     "coaches": [
       "טל גילת"
@@ -612,18 +646,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_080",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "גיאלי דבורי",
-      "עופרי שרבף"
-    ],
-    "display_name": "חוגי בנות בית אלפא/חפציבה/ניר דוד/מסילות",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_081",
     "tier": null
   },
   {
@@ -856,17 +878,6 @@
     "coaches": [
       "בן רצין"
     ],
-    "display_name": "חוגי גן- גן נר",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_103",
-    "tier": null
-  },
-  {
-    "category": "recreational",
-    "coaches": [
-      "בן רצין"
-    ],
     "display_name": "חוגי א/ב בנים גן נר",
     "sample_note": null,
     "sport": "basketball",
@@ -952,6 +963,17 @@
     "tier": null
   },
   {
+    "category": "juniors",
+    "coaches": [
+      "גילי בן זאב"
+    ],
+    "display_name": "נוער גאון הירדן",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_124",
+    "tier": null
+  },
+  {
     "category": "girls_kids",
     "coaches": [
       "עדי גלמן"
@@ -974,8 +996,20 @@
     "tier": null
   },
   {
+    "category": "youth",
+    "coaches": [
+      "איתן בן עטיה"
+    ],
+    "display_name": "נערים א גאון הירדן/שקד",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_127",
+    "tier": null
+  },
+  {
     "category": null,
     "coaches": [
+      "חוליו",
       "חוליו שוכמן"
     ],
     "display_name": "ניקיון אולם לפני משחק",
@@ -990,7 +1024,7 @@
       "צוות מערך המצוינות"
     ],
     "display_name": "מצוינות קט סל ב",
-    "sample_note": "בניר דוד",
+    "sample_note": "באחווה נעורה",
     "sport": "basketball",
     "team_id": "T_134",
     "tier": null
@@ -1001,7 +1035,7 @@
       "צוות מערך המצוינות"
     ],
     "display_name": "מצוינות קט סל א",
-    "sample_note": "בניר דוד",
+    "sample_note": "באחווה נעורה",
     "sport": "basketball",
     "team_id": "T_135",
     "tier": null
@@ -1108,5 +1142,14 @@
     "sport": "basketball",
     "team_id": "T_150",
     "tier": "לאומית"
+  },
+  {
+    "category": "pre_mini",
+    "coaches": [],
+    "display_name": "ליגת טרום קט סל",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_151",
+    "tier": null
   }
 ]

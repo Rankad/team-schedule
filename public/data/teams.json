@@ -1009,8 +1009,7 @@
   {
     "category": null,
     "coaches": [
-      "חוליו",
-      "חוליו שוכמן"
+      "חוליו"
     ],
     "display_name": "ניקיון אולם לפני משחק",
     "sample_note": null,
@@ -1108,17 +1107,6 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_147",
-    "tier": null
-  },
-  {
-    "category": null,
-    "coaches": [
-      "חוליו"
-    ],
-    "display_name": "ניקיון אולם עין חרוד לאחר מחנה",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_148",
     "tier": null
   },
   {

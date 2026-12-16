@@ -1092,24 +1092,6 @@
     "tier": null
   },
   {
-    "category": "pre_mini",
-    "coaches": [],
-    "display_name": "מחנה חנוכה 2026-טרום קט סל",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_146",
-    "tier": null
-  },
-  {
-    "category": "mini_a",
-    "coaches": [],
-    "display_name": "מחנה חנוכה 2026- קט סל א/ב בנים",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_147",
-    "tier": null
-  },
-  {
     "category": null,
     "coaches": [
       "עופר זיידל"

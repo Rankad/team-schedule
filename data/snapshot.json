@@ -3263,6 +3263,21 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "סהר טיבי",
+      "date": "2026-12-19",
+      "end": "2026-12-19T20:30:00+02:00",
+      "flags": null,
+      "id": "4tpgpfk281pbgf11hna50urtk9",
+      "location": "עין חרוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-19T18:30:00+02:00",
+      "team_id": "T_038",
+      "week_key": "2026-12-13",
+      "weekday": 6
+    },
+    {
+      "activity_type": "training",
       "coach_text": "ניר גוב/יובל בר לב",
       "date": "2026-12-19",
       "end": "2026-12-19T20:30:00+02:00",
@@ -3273,21 +3288,6 @@
       "sport": "basketball",
       "start": "2026-12-19T18:30:00+02:00",
       "team_id": "T_039",
-      "week_key": "2026-12-13",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-12-19",
-      "end": "2026-12-19T20:30:00+02:00",
-      "flags": null,
-      "id": "6gi6q8vom3kvo7vmirkdnalta7",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-19T18:30:00+02:00",
-      "team_id": "T_150",
       "week_key": "2026-12-13",
       "weekday": 6
     },
@@ -3325,16 +3325,16 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "סהר טיבי",
+      "coach_text": "ברק וינריב",
       "date": "2026-12-19",
       "end": "2026-12-19T22:30:00+02:00",
       "flags": null,
-      "id": "4tpgpfk281pbgf11hna50urtk9",
+      "id": "6gi6q8vom3kvo7vmirkdnalta7",
       "location": "גן נר",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-19T20:30:00+02:00",
-      "team_id": "T_038",
+      "team_id": "T_150",
       "week_key": "2026-12-13",
       "weekday": 6
     },
@@ -3433,5 +3433,5 @@
       "weekday": 2
     }
   ],
-  "generated_at": "2026-12-17T11:30:10Z"
+  "generated_at": "2026-12-17T18:14:42Z"
 }

@@ -1206,5 +1206,13 @@
     "tier": null,
     "sport": "basketball",
     "first_seen": "2026-12-18"
+  },
+  "T_152": {
+    "normalized_name": "נשים לאומית נערות א על",
+    "display_name": "נשים לאומית/נערות א על",
+    "category": "girls_youth",
+    "tier": "לאומית",
+    "sport": "basketball",
+    "first_seen": "2026-12-26"
   }
 }

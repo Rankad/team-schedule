@@ -229,7 +229,7 @@
       "טל יזרעאלי"
     ],
     "display_name": "ילדים א צעירים",
-    "sample_note": null,
+    "sample_note": "אימון קצר כי הרבה הולכים למשחק בגן נר",
     "sport": "basketball",
     "team_id": "T_029",
     "tier": null
@@ -253,7 +253,7 @@
       "ניר גוב"
     ],
     "display_name": "נוער על",
-    "sample_note": "חצי שעה ראשונה חדר כושר",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_031",
     "tier": "על"
@@ -319,7 +319,7 @@
       "סהר טיבי"
     ],
     "display_name": "נערים ט לאומית",
-    "sample_note": null,
+    "sample_note": "משחק אימון",
     "sport": "basketball",
     "team_id": "T_038",
     "tier": "לאומית"
@@ -331,7 +331,7 @@
       "ניר גוב"
     ],
     "display_name": "נערים לאומית",
-    "sample_note": "פיזור לכפר רופין",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_039",
     "tier": "לאומית"
@@ -624,6 +624,17 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_075",
+    "tier": null
+  },
+  {
+    "category": "juniors",
+    "coaches": [
+      "פלא תמיר"
+    ],
+    "display_name": "נוער מערב",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_076",
     "tier": null
   },
   {
@@ -1023,7 +1034,7 @@
       "צוות מערך המצוינות"
     ],
     "display_name": "מצוינות קט סל ב",
-    "sample_note": "באחווה נעורה",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_134",
     "tier": null
@@ -1034,7 +1045,7 @@
       "צוות מערך המצוינות"
     ],
     "display_name": "מצוינות קט סל א",
-    "sample_note": "באחווה נעורה",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_135",
     "tier": null
@@ -1121,5 +1132,16 @@
     "sport": "basketball",
     "team_id": "T_151",
     "tier": null
+  },
+  {
+    "category": "girls_youth",
+    "coaches": [
+      "ברק וינריב"
+    ],
+    "display_name": "נשים לאומית/נערות א על",
+    "sample_note": "חצי שעה ראשונה בחדר כושר",
+    "sport": "basketball",
+    "team_id": "T_152",
+    "tier": "לאומית"
   }
 ]

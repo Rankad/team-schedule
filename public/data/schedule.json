@@ -1,53 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:29:20Z",
+  "generated_at": "2026-12-20T10:39:21Z",
   "sessions": [
-    {
-      "activity_type": "training",
-      "coach_text": "גיא גודס/גולן יבלונבסקי",
-      "date": "2026-12-12",
-      "end": "2026-12-12T12:00:00+02:00",
-      "flags": [
-        "team_name_has_club_token"
-      ],
-      "id": "3jj0k4ade2oupg3736u8c7snn9",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-12T10:00:00+02:00",
-      "team_id": "T_042",
-      "week_key": "2026-12-06",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "סהר טיבי",
-      "date": "2026-12-12",
-      "end": "2026-12-12T20:30:00+02:00",
-      "flags": null,
-      "id": "2jn396d118kveh354m3e792a64",
-      "location": "אחווה נעורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-12T18:30:00+02:00",
-      "team_id": "T_038",
-      "week_key": "2026-12-06",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-12-12",
-      "end": "2026-12-12T22:30:00+02:00",
-      "flags": null,
-      "id": "48rchfon0bb4d9recphuf7m83f",
-      "location": "אחווה נעורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-12T20:30:00+02:00",
-      "team_id": "T_009",
-      "week_key": "2026-12-06",
-      "weekday": 6
-    },
     {
       "activity_type": "training",
       "coach_text": null,
@@ -3621,7 +3574,6 @@
     }
   ],
   "weeks": [
-    "2026-12-06",
     "2026-12-13",
     "2026-12-20",
     "2026-12-27",

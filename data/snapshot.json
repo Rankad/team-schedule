@@ -2,36 +2,6 @@
   "events": [
     {
       "activity_type": "training",
-      "coach_text": "חוליו",
-      "date": "2026-12-14",
-      "end": "2026-12-14T17:15:00+02:00",
-      "flags": null,
-      "id": "7v1i0emm03m43mvfg9el47tg5u",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-14T16:30:00+02:00",
-      "team_id": "T_129",
-      "week_key": "2026-12-13",
-      "weekday": 1
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "עדי פירסטנברג",
-      "date": "2026-12-14",
-      "end": "2026-12-14T19:00:00+02:00",
-      "flags": null,
-      "id": "5u1dghdkj7plgdf3e37u17pnu9",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-14T17:00:00+02:00",
-      "team_id": "T_015",
-      "week_key": "2026-12-13",
-      "weekday": 1
-    },
-    {
-      "activity_type": "training",
       "coach_text": "יוגב פרטי",
       "date": "2026-12-15",
       "end": "2026-12-15T16:30:00+02:00",
@@ -2050,16 +2020,16 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
+      "coach_text": "עודד הנדלר",
       "date": "2026-12-23",
-      "end": "2026-12-23T17:00:00+02:00",
+      "end": "2026-12-23T16:30:00+02:00",
       "flags": null,
-      "id": "4uk4i1knrphvntj9f787dsgo0j",
+      "id": "388jd52577siqrjvk3q734p48b",
       "location": "גן נר",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-23T15:00:00+02:00",
-      "team_id": "T_031",
+      "team_id": "T_057",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -2144,21 +2114,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "עודד הנדלר",
-      "date": "2026-12-23",
-      "end": "2026-12-23T17:30:00+02:00",
-      "flags": null,
-      "id": "388jd52577siqrjvk3q734p48b",
-      "location": "מגרש פתוח גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-23T16:00:00+02:00",
-      "team_id": "T_057",
-      "week_key": "2026-12-20",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
       "coach_text": "רתם הטב/שקד היימן",
       "date": "2026-12-23",
       "end": "2026-12-23T17:00:00+02:00",
@@ -2229,6 +2184,21 @@
       "sport": "basketball",
       "start": "2026-12-23T16:30:00+02:00",
       "team_id": "T_055",
+      "week_key": "2026-12-20",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "עודד הנדלר",
+      "date": "2026-12-23",
+      "end": "2026-12-23T18:00:00+02:00",
+      "flags": null,
+      "id": "5u9c30e62tjhjhruo1puvnqo7r",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-23T16:30:00+02:00",
+      "team_id": "T_062",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -2353,21 +2323,6 @@
       "sport": "basketball",
       "start": "2026-12-23T17:30:00+02:00",
       "team_id": "T_022",
-      "week_key": "2026-12-20",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "עודד הנדלר",
-      "date": "2026-12-23",
-      "end": "2026-12-23T19:00:00+02:00",
-      "flags": null,
-      "id": "5u9c30e62tjhjhruo1puvnqo7r",
-      "location": "מגרש פתוח גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-23T17:30:00+02:00",
-      "team_id": "T_062",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -2519,7 +2474,7 @@
       "end": "2026-12-23T20:30:00+02:00",
       "flags": null,
       "id": "1g0noliipbidn44ad0ma4kq415",
-      "location": "עין חרוד",
+      "location": "אחווה נעורה",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-23T18:30:00+02:00",
@@ -2544,16 +2499,16 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "טל יזרעאלי",
+      "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
       "date": "2026-12-23",
-      "end": "2026-12-23T20:00:00+02:00",
+      "end": "2026-12-23T20:30:00+02:00",
       "flags": null,
-      "id": "2d059l3n1o5p3p7qtmgrnfec6o",
-      "location": "אחווה נעורה",
+      "id": "4uk4i1knrphvntj9f787dsgo0j",
+      "location": "עין חרוד",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-23T18:30:00+02:00",
-      "team_id": "T_059",
+      "team_id": "T_031",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -2569,6 +2524,23 @@
       "sport": "basketball",
       "start": "2026-12-23T19:00:00+02:00",
       "team_id": "T_030",
+      "week_key": "2026-12-20",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "אילן היימן",
+      "date": "2026-12-23",
+      "end": "2026-12-23T20:30:00+02:00",
+      "flags": null,
+      "id": "5qson7ofssb3g9do75hj1stmnv",
+      "location": "ניר דוד",
+      "notes": [
+        "מור קיקו מחליף"
+      ],
+      "sport": "basketball",
+      "start": "2026-12-23T19:00:00+02:00",
+      "team_id": "T_065",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -2589,23 +2561,6 @@
       "sport": "basketball",
       "start": "2026-12-23T19:30:00+02:00",
       "team_id": "T_038",
-      "week_key": "2026-12-20",
-      "weekday": 3
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "אילן היימן",
-      "date": "2026-12-23",
-      "end": "2026-12-23T21:00:00+02:00",
-      "flags": null,
-      "id": "5qson7ofssb3g9do75hj1stmnv",
-      "location": "חמדיה",
-      "notes": [
-        "מור קיקו מחליף"
-      ],
-      "sport": "basketball",
-      "start": "2026-12-23T19:30:00+02:00",
-      "team_id": "T_065",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -2633,11 +2588,41 @@
       "end": "2026-12-23T22:00:00+02:00",
       "flags": null,
       "id": "3ql3418umcd19fnmn9ahbk0c2u",
-      "location": "עין חרוד",
+      "location": "אחווה נעורה",
       "notes": null,
       "sport": "basketball",
       "start": "2026-12-23T20:30:00+02:00",
       "team_id": "T_035",
+      "week_key": "2026-12-20",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "ירון רוטנברג",
+      "date": "2026-12-23",
+      "end": "2026-12-23T22:00:00+02:00",
+      "flags": null,
+      "id": "4r5a7s5hhq4ekp3g8ts1iipsjr",
+      "location": "ניר דוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-23T20:30:00+02:00",
+      "team_id": "T_040",
+      "week_key": "2026-12-20",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "טל יזרעאלי",
+      "date": "2026-12-23",
+      "end": "2026-12-23T22:00:00+02:00",
+      "flags": null,
+      "id": "2d059l3n1o5p3p7qtmgrnfec6o",
+      "location": "עין חרוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-23T20:30:00+02:00",
+      "team_id": "T_059",
       "week_key": "2026-12-20",
       "weekday": 3
     },
@@ -3497,5 +3482,5 @@
       "weekday": 2
     }
   ],
-  "generated_at": "2026-12-21T21:32:24Z"
+  "generated_at": "2026-12-22T12:29:07Z"
 }

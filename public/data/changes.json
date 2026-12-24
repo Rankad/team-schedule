@@ -1,4 +1,18 @@
 {
-  "changes": [],
-  "generated_at": "2026-12-23T19:30:10Z"
+  "changes": [
+    {
+      "kind": "removed",
+      "new": null,
+      "old": {
+        "end": "2026-12-16T20:30:00+02:00",
+        "location": "גן נר",
+        "start": "2026-12-16T18:30:00+02:00",
+        "team_id": "T_099"
+      },
+      "session_id": "3j1dilovdm0d54b2fb8uov96tb",
+      "team_id": "T_099",
+      "week_key": "2026-12-13"
+    }
+  ],
+  "generated_at": "2026-12-24T12:12:25Z"
 }

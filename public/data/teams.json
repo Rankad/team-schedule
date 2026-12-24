@@ -840,18 +840,6 @@
     "tier": null
   },
   {
-    "category": "girls_youth",
-    "coaches": [
-      "ברק וינריב",
-      "עדי גלמן"
-    ],
-    "display_name": "נערות א על/נערות ב על",
-    "sample_note": "ללא 7 שחקניות עמק חרוד בנות",
-    "sport": "basketball",
-    "team_id": "T_099",
-    "tier": "על"
-  },
-  {
     "category": "recreational",
     "coaches": [
       "איתן פרג"

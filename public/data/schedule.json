@@ -1,23 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:30:10Z",
+  "generated_at": "2026-12-24T12:12:25Z",
   "sessions": [
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב/עדי גלמן",
-      "date": "2026-12-16",
-      "end": "2026-12-16T20:30:00+02:00",
-      "flags": null,
-      "id": "3j1dilovdm0d54b2fb8uov96tb",
-      "location": "גן נר",
-      "notes": [
-        "ללא 7 שחקניות עמק חרוד בנות"
-      ],
-      "sport": "basketball",
-      "start": "2026-12-16T18:30:00+02:00",
-      "team_id": "T_099",
-      "week_key": "2026-12-13",
-      "weekday": 3
-    },
     {
       "activity_type": "training",
       "coach_text": null,

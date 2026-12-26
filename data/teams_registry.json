@@ -1214,5 +1214,13 @@
     "tier": "לאומית",
     "sport": "basketball",
     "first_seen": "2026-12-26"
+  },
+  "T_153": {
+    "normalized_name": "מצוינות",
+    "display_name": "מצוינות",
+    "category": null,
+    "tier": null,
+    "sport": "basketball",
+    "first_seen": "2026-12-27"
   }
 }

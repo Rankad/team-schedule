@@ -161,7 +161,7 @@
       "יוגב פרטי"
     ],
     "display_name": "קט סל ב מרכז",
-    "sample_note": null,
+    "sample_note": "השלמה",
     "sport": "basketball",
     "team_id": "T_019",
     "tier": null
@@ -253,7 +253,7 @@
       "ניר גוב"
     ],
     "display_name": "נוער על",
-    "sample_note": null,
+    "sample_note": "חצי שעה ראשונה חדר כושר",
     "sport": "basketball",
     "team_id": "T_031",
     "tier": "על"
@@ -840,6 +840,18 @@
     "tier": null
   },
   {
+    "category": "girls_youth",
+    "coaches": [
+      "ברק וינריב",
+      "עדי גלמן"
+    ],
+    "display_name": "נערות א על/נערות ב על",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_099",
+    "tier": "על"
+  },
+  {
     "category": "recreational",
     "coaches": [
       "איתן פרג"
@@ -995,6 +1007,17 @@
     "tier": null
   },
   {
+    "category": null,
+    "coaches": [
+      "חוליו"
+    ],
+    "display_name": "ניקיון אולם לפני משחק",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_129",
+    "tier": null
+  },
+  {
     "category": "mini_b",
     "coaches": [
       "צוות מערך המצוינות"
@@ -1091,15 +1114,6 @@
     "tier": "לאומית"
   },
   {
-    "category": "pre_mini",
-    "coaches": [],
-    "display_name": "ליגת טרום קט סל",
-    "sample_note": null,
-    "sport": "basketball",
-    "team_id": "T_151",
-    "tier": null
-  },
-  {
     "category": "girls_youth",
     "coaches": [
       "ברק וינריב"
@@ -1109,5 +1123,16 @@
     "sport": "basketball",
     "team_id": "T_152",
     "tier": "לאומית"
+  },
+  {
+    "category": null,
+    "coaches": [
+      "יואב שנקמן"
+    ],
+    "display_name": "מצוינות",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_153",
+    "tier": null
   }
 ]

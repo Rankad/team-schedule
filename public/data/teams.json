@@ -1009,7 +1009,8 @@
   {
     "category": null,
     "coaches": [
-      "חוליו"
+      "חוליו",
+      "חוליו שוכמן"
     ],
     "display_name": "ניקיון אולם לפני משחק",
     "sample_note": null,
@@ -1133,6 +1134,15 @@
     "sample_note": null,
     "sport": "basketball",
     "team_id": "T_153",
+    "tier": null
+  },
+  {
+    "category": "recreational",
+    "coaches": [],
+    "display_name": "חוג טניס מגרש פתוח בגן נר",
+    "sample_note": null,
+    "sport": "basketball",
+    "team_id": "T_154",
     "tier": null
   }
 ]

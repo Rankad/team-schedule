@@ -1222,5 +1222,13 @@
     "tier": null,
     "sport": "basketball",
     "first_seen": "2026-12-27"
+  },
+  "T_154": {
+    "normalized_name": "חוג טניס מגרש פתוח בגן נר",
+    "display_name": "חוג טניס מגרש פתוח בגן נר",
+    "category": "recreational",
+    "tier": null,
+    "sport": "basketball",
+    "first_seen": "2026-12-31"
   }
 }

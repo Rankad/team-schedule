@@ -2,68 +2,6 @@
   "events": [
     {
       "activity_type": "training",
-      "coach_text": "גיא גודס/גולן יבלונבסקי",
-      "date": "2026-12-19",
-      "end": "2026-12-19T20:30:00+02:00",
-      "flags": [
-        "team_name_has_club_token"
-      ],
-      "id": "1acn8bdgj45se9i15te0ao5isi",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-19T16:30:00+02:00",
-      "team_id": "T_042",
-      "week_key": "2026-12-13",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "סהר טיבי",
-      "date": "2026-12-19",
-      "end": "2026-12-19T20:30:00+02:00",
-      "flags": null,
-      "id": "4tpgpfk281pbgf11hna50urtk9",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-19T18:30:00+02:00",
-      "team_id": "T_038",
-      "week_key": "2026-12-13",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
-      "date": "2026-12-19",
-      "end": "2026-12-19T22:30:00+02:00",
-      "flags": null,
-      "id": "4hd70hb863ffjojgl4heqn22l0",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-19T20:30:00+02:00",
-      "team_id": "T_031",
-      "week_key": "2026-12-13",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "ברק וינריב",
-      "date": "2026-12-19",
-      "end": "2026-12-19T22:30:00+02:00",
-      "flags": null,
-      "id": "6gi6q8vom3kvo7vmirkdnalta7",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-19T20:30:00+02:00",
-      "team_id": "T_150",
-      "week_key": "2026-12-13",
-      "weekday": 6
-    },
-    {
-      "activity_type": "training",
       "coach_text": "פלא תמיר/ישי דינר",
       "date": "2026-12-20",
       "end": "2026-12-20T07:30:00+02:00",
@@ -3629,21 +3567,6 @@
     },
     {
       "activity_type": "training",
-      "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
-      "date": "2026-12-27",
-      "end": "2026-12-27T19:00:00+02:00",
-      "flags": null,
-      "id": "ge52b9cvl9tt02rutffctrs5mk",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-27T17:00:00+02:00",
-      "team_id": "T_031",
-      "week_key": "2026-12-27",
-      "weekday": 0
-    },
-    {
-      "activity_type": "training",
       "coach_text": "פז תשובה",
       "date": "2026-12-27",
       "end": "2026-12-27T18:00:00+02:00",
@@ -3684,6 +3607,21 @@
       "sport": "basketball",
       "start": "2026-12-27T17:30:00+02:00",
       "team_id": "T_025",
+      "week_key": "2026-12-27",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "יואב שנקמן/ניר גוב/טל גילת",
+      "date": "2026-12-27",
+      "end": "2026-12-27T19:30:00+02:00",
+      "flags": null,
+      "id": "ge52b9cvl9tt02rutffctrs5mk",
+      "location": "עין חרוד",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2026-12-27T17:30:00+02:00",
+      "team_id": "T_031",
       "week_key": "2026-12-27",
       "weekday": 0
     },
@@ -5732,6 +5670,23 @@
       "weekday": 4
     },
     {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2026-12-31",
+      "end": "2026-12-31T12:00:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "64sj8e9g75j36bb26tij0b9k60sjab9o64p3abb5c8pj2e1m74qm2o9n64",
+      "location": "כתובת: , בית השיטה",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2026-12-31T11:50:00+02:00",
+      "team_id": null,
+      "week_key": "2026-12-27",
+      "weekday": 4
+    },
+    {
       "activity_type": "training",
       "coach_text": "יובל בר לב",
       "date": "2026-12-31",
@@ -6535,7 +6490,24 @@
       "team_id": "T_144",
       "week_key": "2027-01-10",
       "weekday": 2
+    },
+    {
+      "activity_type": "unknown",
+      "coach_text": null,
+      "date": "2027-01-13",
+      "end": "2027-01-13T15:30:00+02:00",
+      "flags": [
+        "unrecognized_title"
+      ],
+      "id": "9g3cv70kp69lafur818ovuv2gk",
+      "location": "אולם עין חרוד",
+      "notes": null,
+      "sport": "unknown",
+      "start": "2027-01-13T14:00:00+02:00",
+      "team_id": null,
+      "week_key": "2027-01-10",
+      "weekday": 3
     }
   ],
-  "generated_at": "2026-12-26T17:56:56Z"
+  "generated_at": "2026-12-27T11:38:57Z"
 }

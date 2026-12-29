@@ -214,11 +214,10 @@
   {
     "category": "kids_a",
     "coaches": [
-      "תמיר פינטל",
-      "תמיר פינטל ב"
+      "תמיר פינטל"
     ],
     "display_name": "ילדים א מערב",
-    "sample_note": "במקום יום א",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_025",
     "tier": null

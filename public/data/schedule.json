@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:37:51Z",
+  "generated_at": "2026-12-30T20:06:47Z",
   "sessions": [
     {
       "activity_type": "training",
@@ -3918,23 +3918,6 @@
       "sport": "basketball",
       "start": "2026-12-31T09:00:00+02:00",
       "team_id": "T_043",
-      "week_key": "2026-12-27",
-      "weekday": 4
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-12-31",
-      "end": "2026-12-31T12:00:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "64sj8e9g75j36bb26tij0b9k60sjab9o64p3abb5c8pj2e1m74qm2o9n64",
-      "location": "כתובת: , בית השיטה",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-12-31T11:50:00+02:00",
-      "team_id": null,
       "week_key": "2026-12-27",
       "weekday": 4
     },

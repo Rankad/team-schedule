@@ -318,7 +318,7 @@
       "סהר טיבי"
     ],
     "display_name": "נערים ט לאומית",
-    "sample_note": "משחק אימון",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_038",
     "tier": "לאומית"
@@ -609,7 +609,7 @@
       "פז תשובה"
     ],
     "display_name": "טרום בנות קט סל מזרח",
-    "sample_note": "בחמדיה חד פעמי",
+    "sample_note": null,
     "sport": "basketball",
     "team_id": "T_074",
     "tier": null

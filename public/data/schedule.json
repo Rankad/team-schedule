@@ -1,117 +1,6 @@
 {
-  "generated_at": "2027-01-01T13:28:03Z",
+  "generated_at": "2027-01-01T22:36:54Z",
   "sessions": [
-    {
-      "activity_type": "training",
-      "coach_text": "בן רצין",
-      "date": "2026-12-25",
-      "end": "2026-12-25T09:10:00+02:00",
-      "flags": null,
-      "id": "4srgc7bpe2li1ma1j8aseuta1c",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-25T08:10:00+02:00",
-      "team_id": "T_104",
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "בן רצין",
-      "date": "2026-12-25",
-      "end": "2026-12-25T10:40:00+02:00",
-      "flags": null,
-      "id": "1e3eifmc4r133n48gr6e0ci4am",
-      "location": "גן נר",
-      "notes": [
-        "כיתות ג-ד"
-      ],
-      "sport": "basketball",
-      "start": "2026-12-25T09:10:00+02:00",
-      "team_id": "T_105",
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "גיא גודס/גולן יבלונבסקי",
-      "date": "2026-12-25",
-      "end": "2026-12-25T14:30:00+02:00",
-      "flags": [
-        "team_name_has_club_token"
-      ],
-      "id": "3v56148srr9v70qgscljji2ncf",
-      "location": "גן נר",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-25T11:00:00+02:00",
-      "team_id": "T_042",
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "צוות מערך המצוינות",
-      "date": "2026-12-25",
-      "end": "2026-12-25T13:30:00+02:00",
-      "flags": null,
-      "id": "3bgd8l5108bki5pmdfst8a2tp0",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-25T12:00:00+02:00",
-      "team_id": "T_135",
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
-    {
-      "activity_type": "unknown",
-      "coach_text": null,
-      "date": "2026-12-25",
-      "end": "2026-12-25T15:30:00+02:00",
-      "flags": [
-        "unrecognized_title"
-      ],
-      "id": "1kq9o4r5gdb3q8vra9e3856231",
-      "location": "ביכורה",
-      "notes": null,
-      "sport": "unknown",
-      "start": "2026-12-25T13:30:00+02:00",
-      "team_id": null,
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "צוות מערך המצוינות",
-      "date": "2026-12-25",
-      "end": "2026-12-25T15:00:00+02:00",
-      "flags": null,
-      "id": "0ttu6l8jq260otpredg6t2k6an",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-25T13:30:00+02:00",
-      "team_id": "T_134",
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
-    {
-      "activity_type": "training",
-      "coach_text": "עופר זיידל",
-      "date": "2026-12-25",
-      "end": "2026-12-25T17:00:00+02:00",
-      "flags": null,
-      "id": "5dq9al05kn97fb50bjja4igo9a",
-      "location": "עין חרוד",
-      "notes": null,
-      "sport": "basketball",
-      "start": "2026-12-25T15:00:00+02:00",
-      "team_id": "T_149",
-      "week_key": "2026-12-20",
-      "weekday": 5
-    },
     {
       "activity_type": "training",
       "coach_text": "סהר טיבי",
@@ -3416,6 +3305,23 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "גיא גודס/גולן יבלונבסקי",
+      "date": "2027-01-03",
+      "end": "2027-01-03T14:00:00+02:00",
+      "flags": [
+        "team_name_has_club_token"
+      ],
+      "id": "fjus5qo007mm096cv6n85djr7o",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2027-01-03T10:00:00+02:00",
+      "team_id": "T_042",
+      "week_key": "2027-01-03",
+      "weekday": 0
+    },
+    {
+      "activity_type": "training",
       "coach_text": "יואב שנקמן",
       "date": "2027-01-03",
       "end": "2027-01-03T12:00:00+02:00",
@@ -4001,6 +3907,23 @@
       "sport": "basketball",
       "start": "2027-01-04T07:00:00+02:00",
       "team_id": "T_111",
+      "week_key": "2027-01-03",
+      "weekday": 1
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "גיא גודס/גולן יבלונבסקי",
+      "date": "2027-01-04",
+      "end": "2027-01-04T12:00:00+02:00",
+      "flags": [
+        "team_name_has_club_token"
+      ],
+      "id": "981t0q70dhcm74osgfpf9j3t2k",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2027-01-04T09:00:00+02:00",
+      "team_id": "T_042",
       "week_key": "2027-01-03",
       "weekday": 1
     },
@@ -5069,6 +4992,23 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "גיא גודס/גולן יבלונבסקי",
+      "date": "2027-01-06",
+      "end": "2027-01-06T14:30:00+02:00",
+      "flags": [
+        "team_name_has_club_token"
+      ],
+      "id": "77qvjtktddtaalhp3vtnag0se4",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2027-01-06T10:30:00+02:00",
+      "team_id": "T_042",
+      "week_key": "2027-01-03",
+      "weekday": 3
+    },
+    {
+      "activity_type": "training",
       "coach_text": "נעה שמעוני",
       "date": "2027-01-06",
       "end": "2027-01-06T14:30:00+02:00",
@@ -5785,6 +5725,23 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "גיא גודס/גולן יבלונבסקי",
+      "date": "2027-01-07",
+      "end": "2027-01-07T14:00:00+02:00",
+      "flags": [
+        "team_name_has_club_token"
+      ],
+      "id": "b1ou0c1asbfnj58iup52o9edek",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2027-01-07T10:00:00+02:00",
+      "team_id": "T_042",
+      "week_key": "2027-01-03",
+      "weekday": 4
+    },
+    {
+      "activity_type": "training",
       "coach_text": "יובל בר לב",
       "date": "2027-01-07",
       "end": "2027-01-07T14:30:00+02:00",
@@ -6325,6 +6282,23 @@
     },
     {
       "activity_type": "training",
+      "coach_text": "גיא גודס/גולן יבלונבסקי",
+      "date": "2027-01-08",
+      "end": "2027-01-08T14:30:00+02:00",
+      "flags": [
+        "team_name_has_club_token"
+      ],
+      "id": "pqv836idk8jb9b8d9p3fjrdm8o",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2027-01-08T11:00:00+02:00",
+      "team_id": "T_042",
+      "week_key": "2027-01-03",
+      "weekday": 5
+    },
+    {
+      "activity_type": "training",
       "coach_text": "צוות מערך המצוינות",
       "date": "2027-01-08",
       "end": "2027-01-08T13:30:00+02:00",
@@ -6384,6 +6358,23 @@
       "team_id": "T_149",
       "week_key": "2027-01-03",
       "weekday": 5
+    },
+    {
+      "activity_type": "training",
+      "coach_text": "גיא גודס/גולן יבלונבסקי",
+      "date": "2027-01-09",
+      "end": "2027-01-09T20:30:00+02:00",
+      "flags": [
+        "team_name_has_club_token"
+      ],
+      "id": "l022bjaj8jnv61cp0o6u7ng350",
+      "location": "גן נר",
+      "notes": null,
+      "sport": "basketball",
+      "start": "2027-01-09T16:30:00+02:00",
+      "team_id": "T_042",
+      "week_key": "2027-01-03",
+      "weekday": 6
     },
     {
       "activity_type": "training",
